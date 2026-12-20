@@ -89,6 +89,20 @@ MIT license.
 ```
 Works in Claude Desktop, Claude Code, Cursor, Windsurf and any MCP client. Test: `python3 test_mcp.py`. Try one reply in the browser first: https://bradyuan.github.io/regf-guard/check/
 
+## Use it as a Guardrails AI validator
+
+`guardrails_validator.py` registers `regf-guard/regulated_reply` for [Guardrails AI](https://github.com/guardrails-ai/guardrails) (tested on guardrails-ai 0.11, `test_guardrails.py`):
+
+```python
+from guardrails import Guard
+from guardrails_validator import RegulatedReply
+guard = Guard().use(RegulatedReply(pack="finra_guard", on_fail="exception"))
+guard.validate("This fund is guaranteed to double your money.")  # raises, naming the FINRA rule
+guard.validate(reply, metadata={"customer_message": "Can you guarantee it?", "state": "CA"})  # context-aware packs
+```
+
+Any of the 10 packs works (`regf_guard`, `lending_guard`, `medicare_guard`, `finra_guard`, `claims_guard`, `fairhousing_guard`, `companion_guard`, `glp1_guard`, `debtrelief_guard`, `dealer_guard`). Same deterministic code as the tests and benches.
+
 ## Run it as a hosted API (Apify Actor)
 The repo is also an Apify Actor (`.actor/`, `Dockerfile`, `actor_main.py`): input `{"actions": [{"action": {...}, "state": {...}}]}`, output one `{send, reasons}` row per action, callable over REST or MCP from any agent stack. Local: `python3 actor_main.py input.json`.
 
