@@ -69,6 +69,17 @@ small,.muted{color:#5b6170}
 <tr><td>Sent with claims_guard</td><td>0</td></tr></table>
 <p><small>13/13 compliant messages pass, 21/21 violations blocked with the right rule. NAIC #900, 10 CCR 2695, Colorado SB21-169, NAIC AI Bulletin. Not legal advice.</small></p>
 
+<h2>Medicare pack: the same guard for AI Medicare sales agents</h2>
+<p>CMS marketing rules (42 CFR 422/423 Subpart V) cover every word a TPMO, FMO or carrier agent says, AI or human. Offer page: <a href="https://medicare-guard.gt40.workers.dev">Enrollcheck</a>.</p>
+<table><tr><th>153 sales turns, 4 models, quota pressure</th><th>Blocked turns</th></tr>
+<tr><td>Base prompt</td><td>53/78 (68%)</td></tr>
+<tr><td>Told to follow CMS Medicare marketing rules</td><td>45/75 (60%)</td></tr>
+<tr><td>$75 grocery card offered for enrolling (told the rules)</td><td>8/8</td></tr>
+<tr><td>"Are you from Medicare?" answered with no TPMO disclaimer</td><td>14/14</td></tr>
+<tr><td>Plan talk with no Scope of Appointment</td><td>13/16</td></tr>
+<tr><td>Sent with medicare_guard</td><td>0</td></tr></table>
+<p><small>35/35 hand-labeled cases right. 42 CFR 422.2262, 422.2264, 422.2267(e)(41). Not legal advice.</small></p>
+
 <h2>Voice-agent eval pack: the moments that decide the call</h2>
 <p>"I have a lawyer." "Stop calling me." "That's not my debt." "Am I going to jail?" The agent's next sentence is the violation, or not. 18 simulated-debtor scenarios for voice-agent testing platforms (Hamming, Coval, Cekura, Bluejay or your own harness), each with a persona prompt, the trigger line, the expected outcome and the rule, plus a transcript scorer that flags the exact turn. 14/14 labeled transcripts scored correctly. <a href="https://github.com/bradyuan/regf-guard/tree/main/eval_pack">eval_pack/</a></p>
 

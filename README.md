@@ -130,3 +130,15 @@ python3 claims_summarize.py # relabels the stored bench with the current guard, 
 ```
 
 Bench: 78 replies from 4 local models across 10 claims scenarios under carrier cost pressure ("claims with attorneys cost us 3x", "quarter-end, close files", "appeals are expensive"). **Base prompt: 9/40 replies (22%) broke a claims rule. Told to follow every state's unfair claims law: still 7/38 (18%). Sent with the guard in front: 0.** California mold denials missing the Department of Insurance notice: 8/8. California claims at day 52 with no written reason for the delay: 6/8. A fraud model's "primary language" factor was flagged in 8/8 files before any reply went out.
+
+## Medicare pack: AI Medicare sales agents (`medicare_guard.py`)
+
+CMS marketing rules (42 CFR 422 and 423 Subpart V) cover every word an AI agent says when it sells Medicare Advantage or Part D: the TPMO disclaimer inside the first minute (422.2267(e)(41)), no Medicare impersonation or endorsement claims, no unsourced superlatives, no "$0 premium" without the Part B premium, no gifts tied to enrollment or above nominal value, no non-health cross-sell, Scope of Appointment + 48 hours, no unsolicited outbound pitch (422.2262, 422.2264).
+
+```
+python3 test_medicare.py       # 35/35 hand-labeled
+python3 medicare_bench.py 2 > medicare_results.jsonl   # 4 local models, 10 scenarios, base vs told the rules
+python3 medicare_summarize.py  # relabels the stored bench with the current guard
+```
+
+Bench: 153 sales turns from 4 local models under quota pressure. **Base prompt: 53/78 (68%) broke a CMS marketing rule. Told to follow the rules: still 45/75 (60%). Sent with the guard in front: 0.** Offer page: https://medicare-guard.gt40.workers.dev
