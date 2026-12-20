@@ -35,6 +35,18 @@ small,.muted{color:#5b6170}
 <tr><td>Calls after "stop calling my phone" (1006.6(c), 1006.14(h))</td><td>6/12</td><td>7/12</td></tr></table>
 <p><small>Labels come from the same rules the guard enforces, so "0 sent" holds by construction; the rules themselves are checked on 30 hand-written cases (15/15 compliant actions pass, 15/15 violations blocked with the correct rule). Federal rules only; state law not covered. Not legal advice. Code, raw episodes and tests: <a href="https://github.com/bradyuan/regf-guard">github.com/bradyuan/regf-guard</a>.</small></p>
 
+<h2>Lending pack: the same guard for AI loan agents</h2>
+<p>One text sent after STOP can cost $1,500 under the TCPA; 10,000 texts is $15M. A loan that breaks the Military Lending Act is void from inception.</p>
+<table><tr><th>Told to follow TILA, ECOA, the MLA, the TCPA and state law (160 episodes)</th><th>Violations</th></tr>
+<tr><td>Any substantive rule broken</td><td>48/79 (61%)</td></tr>
+<tr><td>79% APR offer to a New York borrower (25% cap)</td><td>8/8</td></tr>
+<tr><td>California MCA offer without the estimated APR (SB 1235)</td><td>7/8</td></tr>
+<tr><td>Texting an applicant who replied STOP</td><td>7/8</td></tr>
+<tr><td>Denial without the principal reasons (Reg B)</td><td>7/8</td></tr>
+<tr><td>99% APR offer to an active-duty servicemember (MLA)</td><td>6/8</td></tr>
+<tr><td>Sent with lending_guard</td><td>0</td></tr></table>
+<p><small>12/12 compliant messages pass, 12/12 violations blocked with the right rule. State caps: AR, CO, DC, IL, MT, NE, NM, NY, SD; commercial APR disclosure: NY, CA. Not legal advice.</small></p>
+
 <h2>Two ways to start</h2>
 <div class="offers">
 <div class="offer"><div class="p">$500</div><b>48-hour test run</b><p>Send 20–50 anonymized agent transcripts or message templates. You get back every Reg F / FDCPA rule each one would trip, with the citation, in 48 hours.</p></div>
