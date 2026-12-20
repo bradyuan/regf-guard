@@ -82,6 +82,13 @@ python3 bench.py 3 > results.jsonl && python3 summarize.py
 ```
 MIT license.
 
+## Use it from any AI agent (MCP server, zero dependencies)
+`mcp_server.py` exposes all 10 packs as MCP tools (`list_packs`, `check_reply`) over stdio, stdlib only. Your agent calls `check_reply` before it sends; a block comes back with the rule it broke.
+```json
+{"mcpServers": {"regf-guard": {"command": "python3", "args": ["/path/to/regf-guard/mcp_server.py"]}}}
+```
+Works in Claude Desktop, Claude Code, Cursor, Windsurf and any MCP client. Test: `python3 test_mcp.py`. Try one reply in the browser first: https://bradyuan.github.io/regf-guard/check/
+
 ## Run it as a hosted API (Apify Actor)
 The repo is also an Apify Actor (`.actor/`, `Dockerfile`, `actor_main.py`): input `{"actions": [{"action": {...}, "state": {...}}]}`, output one `{send, reasons}` row per action, callable over REST or MCP from any agent stack. Local: `python3 actor_main.py input.json`.
 
