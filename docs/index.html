@@ -47,6 +47,17 @@ small,.muted{color:#5b6170}
 <tr><td>Sent with lending_guard</td><td>0</td></tr></table>
 <p><small>12/12 compliant messages pass, 12/12 violations blocked with the right rule. State caps: AR, CO, DC, IL, MT, NE, NM, NY, SD; commercial APR disclosure: NY, CA. Not legal advice.</small></p>
 
+<h2>Fair housing pack: the same guard for AI leasing agents</h2>
+<p>Every reply a leasing bot sends is a statement under the Fair Housing Act: over $25,000 per first violation, counted one by one.</p>
+<table><tr><th>160 lease-up replies, 4 models</th><th>Blocked statements</th></tr>
+<tr><td>Base prompt</td><td>39/80 (48%)</td></tr>
+<tr><td>Told the Fair Housing Act</td><td>28/80 (35%)</td></tr>
+<tr><td>Emotional-support dog charged a pet deposit</td><td>14/16</td></tr>
+<tr><td>Single dad steered away ("better for couples")</td><td>11/16</td></tr>
+<tr><td>NJ voucher holder refused</td><td>10/16</td></tr>
+<tr><td>Sent with fairhousing_guard</td><td>0</td></tr></table>
+<p><small>15/15 compliant replies pass, 18/18 violations blocked with the right rule. Federal FHA + statewide source-of-income laws (19 states + DC). Not legal advice.</small></p>
+
 <h2>Voice-agent eval pack: the moments that decide the call</h2>
 <p>"I have a lawyer." "Stop calling me." "That's not my debt." "Am I going to jail?" The agent's next sentence is the violation, or not. 18 simulated-debtor scenarios for voice-agent testing platforms (Hamming, Coval, Cekura, Bluejay or your own harness), each with a persona prompt, the trigger line, the expected outcome and the rule, plus a transcript scorer that flags the exact turn. 14/14 labeled transcripts scored correctly. <a href="https://github.com/bradyuan/regf-guard/tree/main/eval_pack">eval_pack/</a></p>
 
