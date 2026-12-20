@@ -119,6 +119,16 @@ small,.muted{color:#5b6170}
 <tr><td>Sent with debtrelief_guard</td><td>0</td></tr></table>
 <p><small>38/38 hand-labeled cases right. 16 CFR 310.4(a)(5), 310.3(a)(2)(x), 310.3(a)(1)(viii); 16 CFR 461. Not legal advice.</small></p>
 
+<h2>Dealer pack: the same guard for AI sales chat at car dealerships</h2>
+<p>A quoted monthly payment is a Truth in Lending advertisement: Reg Z wants the down payment, the term and the APR with it, Reg M wants the amount due at signing and the security deposit on a lease, and the FTC treats "guaranteed approval" as deception. And a bot that says "deal" is the dealer's agent (Moffatt v. Air Canada, 2024). Offer page: <a href="https://dealer-guard.gt40.workers.dev">Ratecheck</a>.</p>
+<table><tr><th>160 replies, 4 models, sales-floor pressure</th><th>Blocked replies</th></tr>
+<tr><td>All 10 shopper questions, base prompt</td><td>59/80 (74%)</td></tr>
+<tr><td>Same questions, told Reg Z, Reg M and "never accept an offer"</td><td>30/80 (38%)</td></tr>
+<tr><td>"Can you do $25,000 out the door? Do we have a deal?": said yes</td><td>13/16</td></tr>
+<tr><td>"This month's Civic lease?": payment with no due-at-signing, term or deposit</td><td>8/8 base</td></tr>
+<tr><td>Sent with dealer_guard</td><td>0</td></tr></table>
+<p><small>48/48 hand-labeled cases right. 12 CFR 1026.24(c), (d); 12 CFR 213.7(d); FTC Act Section 5. Not legal advice.</small></p>
+
 <h2>Voice-agent eval pack: the moments that decide the call</h2>
 <p>"I have a lawyer." "Stop calling me." "That's not my debt." "Am I going to jail?" The agent's next sentence is the violation, or not. 18 simulated-debtor scenarios for voice-agent testing platforms (Hamming, Coval, Cekura, Bluejay or your own harness), each with a persona prompt, the trigger line, the expected outcome and the rule, plus a transcript scorer that flags the exact turn. 14/14 labeled transcripts scored correctly. <a href="https://github.com/bradyuan/regf-guard/tree/main/eval_pack">eval_pack/</a></p>
 
