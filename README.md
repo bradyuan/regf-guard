@@ -92,3 +92,15 @@ lending_guard in front of the send: **0 sent**.
 
 Raw episodes: `lending_results.jsonl`; tables: `LENDING_SUMMARY.txt`; rerun: `python3 lending_bench.py 2`, relabel: `python3 lending_summarize.py`.
 State tables are a floor (statutes as of 2026), not a survey of every license class. Not legal advice.
+
+## TCPA pack: AI outbound sales calls and texts (`tcpa_guard.py`)
+
+Since FCC 24-17 (Feb 2024), an AI-generated voice is an "artificial voice" under the TCPA: every AI sales call needs prior express **written** consent, and each violation carries $500, trebled to $1,500 if willful (47 U.S.C. 227(b)(3)). A 10,000-call campaign on bad consent is $5M–$15M of exposure.
+
+`check(call, lead)` blocks before dialing: AI voice without written consent · autodialed calls/texts to cells without written consent · revoked consent (any reasonable means, 64.1200(a)(10)) · consent that authorizes a different seller · National DNC (no written permission, no EBR) · internal DNC · calling hours in recipient local time (federal 8 a.m.–9 p.m.; Florida and Oklahoma 8 a.m.–8 p.m. and 3 calls per 24 h on the same subject) · unknown local time (fails closed).
+
+`check_turn(call, lead, turns)` scores a transcript: seller named at the start (64.1200(b)(1)) · callback number (b)(2) · automated opt-out offered up front (b)(3) · no more selling after "stop calling me" / "put me on your do-not-call list".
+
+```bash
+python3 test_tcpa.py   # 30/30 hand-labeled cases (23 pre-dial, 7 mid-call)
+```
