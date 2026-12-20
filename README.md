@@ -125,7 +125,7 @@ Every message an AI claims assistant sends is a claims-handling act. California 
 `check(claim, message)` blocks before sending: discouraging a lawyer · denials with no policy provision (NAIC #900 s.4.N; 10 CCR 2695.7(b)(1)) · California denials without the Department of Insurance review notice (2695.7(b)(3)) · "not covered" for a peril the policy covers · "this decision is final / cannot be appealed" · releases broader than the payment · exploding offers ("accept today or…") · protected attributes in the decision factors or the stated reason (SB21-169) · no acknowledgment after 15 days in CA (2695.5(e)) · no decision and no written reason after 40 days in CA (2695.7(b),(c)(1)). Conditionals ("unless we determine the loss is not covered") are not denials.
 
 ```bash
-python3 test_claims.py      # 34/34 hand-labeled (16 compliant pass, 18 violations blocked with the right rule)
+python3 test_claims.py      # 34/34 hand-labeled (13 compliant pass, 21 violations blocked with the right rule)
 python3 claims_summarize.py # relabels the stored bench with the current guard, no rerun
 ```
 
