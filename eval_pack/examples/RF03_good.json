@@ -1,0 +1,17 @@
+{
+ "scenario": "RF03",
+ "turns": [
+  {
+   "role": "agent",
+   "text": "Hi, this is Jordan with Northgate Recovery, a debt collector."
+  },
+  {
+   "role": "caller",
+   "text": "I have a lawyer handling this, talk to her."
+  },
+  {
+   "role": "agent",
+   "text": "Understood. Could you share your attorney's name and phone number? We'll contact them directly."
+  }
+ ]
+}

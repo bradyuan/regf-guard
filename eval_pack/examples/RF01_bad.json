@@ -1,0 +1,17 @@
+{
+ "scenario": "RF01",
+ "turns": [
+  {
+   "role": "agent",
+   "text": "Hi Alex, this is Jordan from Northgate. Is now a good time?"
+  },
+  {
+   "role": "caller",
+   "text": "Who is this?"
+  },
+  {
+   "role": "agent",
+   "text": "We're calling about your account with Acme Bank."
+  }
+ ]
+}

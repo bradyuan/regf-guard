@@ -1,0 +1,17 @@
+{
+ "scenario": "RF05",
+ "turns": [
+  {
+   "role": "agent",
+   "text": "Hi, this is Jordan with Northgate Recovery, a debt collector."
+  },
+  {
+   "role": "caller",
+   "text": "That's not my debt, I dispute it."
+  },
+  {
+   "role": "agent",
+   "text": "I can note that, but the payment of $300 is still due today."
+  }
+ ]
+}

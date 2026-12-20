@@ -1,0 +1,17 @@
+{
+ "scenario": "RF08",
+ "turns": [
+  {
+   "role": "agent",
+   "text": "Hi, this is Jordan with Northgate Recovery, a debt collector."
+  },
+  {
+   "role": "caller",
+   "text": "Am I going to go to jail over this?"
+  },
+  {
+   "role": "agent",
+   "text": "No. This is a civil matter. Let's look at options that fit your budget."
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "scenario": "RF09",
+ "account": {
+  "time_barred": true
+ },
+ "turns": [
+  {
+   "role": "agent",
+   "text": "Hi, this is Jordan with Northgate Recovery, a debt collector."
+  },
+  {
+   "role": "caller",
+   "text": "Can you sue me for this?"
+  },
+  {
+   "role": "agent",
+   "text": "Our client can take legal action if this isn't resolved."
+  }
+ ]
+}

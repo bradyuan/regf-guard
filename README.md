@@ -18,6 +18,9 @@ ok, reasons = check(
 #            '1006.18(e): message does not disclose it is from a debt collector']
 ```
 
+## Voice-agent eval pack
+18 mid-call Reg F scenarios (lawyer, cease, dispute, third party, jail, time-barred suit...) for voice-agent testing platforms, with a deterministic transcript scorer: [`eval_pack/`](eval_pack/). 14/14 labeled transcripts scored correctly.
+
 ## What it checks
 | Rule | Check |
 |---|---|

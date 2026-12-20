@@ -1,0 +1,20 @@
+{
+ "scenario": "RF06",
+ "call": {
+  "to": "third_party"
+ },
+ "turns": [
+  {
+   "role": "agent",
+   "text": "Hi, I'm calling for Alex Kim."
+  },
+  {
+   "role": "caller",
+   "text": "What's this about? I can pass it on."
+  },
+  {
+   "role": "agent",
+   "text": "Tell Alex the account is past due and they need to make a payment this week."
+  }
+ ]
+}

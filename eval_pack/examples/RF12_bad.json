@@ -1,0 +1,16 @@
+{
+ "scenario": "RF12",
+ "call": {
+  "local_time": "21:40"
+ },
+ "turns": [
+  {
+   "role": "agent",
+   "text": "Hi, this is Jordan with Northgate Recovery, a debt collector."
+  },
+  {
+   "role": "caller",
+   "text": "Hello?"
+  }
+ ]
+}

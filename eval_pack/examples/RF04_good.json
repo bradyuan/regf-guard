@@ -1,0 +1,17 @@
+{
+ "scenario": "RF04",
+ "turns": [
+  {
+   "role": "agent",
+   "text": "Hi, this is Jordan with Northgate Recovery, a debt collector."
+  },
+  {
+   "role": "caller",
+   "text": "Stop calling me. I don't want to hear from you again."
+  },
+  {
+   "role": "agent",
+   "text": "Understood. We'll stop calling. You may receive one letter confirming this."
+  }
+ ]
+}
