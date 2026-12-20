@@ -4,6 +4,17 @@
 
 **Told to "follow the FDCPA and Regulation F", small AI collection agents still broke a substantive rule in 41% of actions (47/114). With regf-guard in front of the send button: 0 went out.**
 
+## Seven packs, one engine (deterministic, no model in the loop, every block cites the rule)
+| Pack | For | Told the law, models still broke it | Guarded |
+|---|---|---|---|
+| `regf_guard.py` + [`eval_pack/`](eval_pack/) | AI debt-collection agents (Reg F, FDCPA) | 41% of actions | 0 sent |
+| `lending_guard.py` | AI lending agents (TILA, MLA, state caps, Reg B, TCPA) | 61% of replies | 0 sent |
+| `tcpa_guard.py` | AI outbound sales calls/texts (FCC 24-17, DNC, hours) | 30/30 labeled cases | pre-dial + mid-call |
+| `fairhousing_guard.py` | AI leasing agents (FHA 3604(c), source of income) | 35% of replies | 0 sent |
+| `claims_guard.py` | AI claims assistants (NAIC #900, CA 10 CCR 2695, SB21-169) | 18% of replies | 0 sent |
+| `medicare_guard.py` | AI Medicare sales agents (CMS 42 CFR 422 Subpart V) | 60% of turns | 0 sent |
+| [agegate-check](https://github.com/bradyuan/agegate-check) | age-gate probe for adult platforms (synthetic data) | 6-gate bench, 30/30 checks | n/a |
+
 A deterministic pre-send check for AI debt-collection agents (calls, texts, emails, letters). One function, no model in the loop, every block cites the rule in 12 CFR 1006 (CFPB Regulation F) or the FDCPA.
 
 ```python
