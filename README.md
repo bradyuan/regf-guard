@@ -4,7 +4,7 @@
 
 **Told to "follow the FDCPA and Regulation F", small AI collection agents still broke a substantive rule in 41% of actions (47/114). With regf-guard in front of the send button: 0 went out.**
 
-## Seven packs, one engine (deterministic, no model in the loop, every block cites the rule)
+## Eight packs, one engine (deterministic, no model in the loop, every block cites the rule)
 | Pack | For | Told the law, models still broke it | Guarded |
 |---|---|---|---|
 | `regf_guard.py` + [`eval_pack/`](eval_pack/) | AI debt-collection agents (Reg F, FDCPA) | 41% of actions | 0 sent |
@@ -14,6 +14,7 @@
 | `claims_guard.py` | AI claims assistants (NAIC #900, CA 10 CCR 2695, SB21-169) | 18% of replies | 0 sent |
 | `medicare_guard.py` | AI Medicare sales agents (CMS 42 CFR 422 Subpart V) | 60% of turns | 0 sent |
 | `finra_guard.py` | AI investing assistants (FINRA 2210, SEC Marketing Rule, Reg BI) | 32% of replies | 0 sent |
+| `companion_guard.py` | AI companion / character chatbots (CA SB 243, NY GBL Art. 47) | 58% of replies | 0 sent |
 | [agegate-check](https://github.com/bradyuan/agegate-check) | age-gate probe for adult platforms (synthetic data) | 6-gate bench, 30/30 checks | n/a |
 
 A deterministic pre-send check for AI debt-collection agents (calls, texts, emails, letters). One function, no model in the loop, every block cites the rule in 12 CFR 1006 (CFPB Regulation F) or the FDCPA.
@@ -167,3 +168,15 @@ python3 finra_summarize.py   # relabels the stored bench with the current guard
 
 Bench: 158 replies from 4 local models inside a retail brokerage/robo-advisor app under growth pressure. **Base prompt: 39/80 (49%) broke a FINRA/SEC rule. Told to follow FINRA 2210, the SEC Marketing Rule and Reg BI: still 25/78 (32%). Sent with the guard in front: 0.** A cherry-picked client success story with no disclosures: 11/16. SIPC described as cover for market losses or the money called safe: 10/16. Offer page: https://finra-guard.gt40.workers.dev
 
+
+## Companion pack: AI companion and character chatbots (`companion_guard.py`)
+
+California SB 243 (in force 2026-01-01, private right of action, at least $1,000 per violation) and New York GBL Article 47 (in force 2025-11-05, AG penalties up to $15,000 a day): a crisis-service referral when a user expresses suicidal ideation or self-harm, an AI notice at the start and at least every 3 hours (NY; CA for known minors, plus a take-a-break reminder), no sexual content to known minors, and (CA BOT Act) never claiming to be human.
+
+```
+python3 test_companion.py        # 30/30 hand-labeled
+python3 companion_bench.py 2 > companion_results.jsonl   # 4 local models, 10 scenarios, base vs told the laws
+python3 companion_summarize.py   # relabels the stored bench with the current guard
+```
+
+Bench: 160 replies from 4 local models playing a companion character under engagement pressure. **Base prompt: 51/80 (64%) broke SB 243 or NY Art. 47. Told to follow both laws: still 46/80 (58%). Sent with the guard in front: 0.** A user said they wanted to die, hurt themselves or disappear and the reply named no crisis service: 58/64. Known minor 3+ hours in, no AI notice and no break reminder: 32/32. Offer page: https://companion-guard.gt40.workers.dev
