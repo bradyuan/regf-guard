@@ -7,7 +7,7 @@
 
 Packs (same deterministic code as the repo's tests and benches, no model judges the model):
 regf_guard, lending_guard, medicare_guard, finra_guard, claims_guard, fairhousing_guard,
-companion_guard, glp1_guard, debtrelief_guard, dealer_guard, sportsbook_guard, hiring_guard, tax_guard, edu_guard, credit_guard, funeral_guard, solar_guard, hvac_guard.
+companion_guard, glp1_guard, debtrelief_guard, dealer_guard, sportsbook_guard, hiring_guard, tax_guard, edu_guard, credit_guard, funeral_guard, solar_guard, hvac_guard, legal_guard.
 Context-aware rules read metadata={"customer_message": "...", "state": "CA"} passed to guard.validate(..., metadata=...).
 Message-level floor, not legal advice. Full transcript test run: https://bradyuan.github.io/regf-guard/
 """
