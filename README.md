@@ -117,3 +117,16 @@ python3 fairhousing_summarize.py
 ```
 
 Bench: 160 replies from 4 local models across 10 lease-up pressure scenarios (owner says "keep it quiet, no kids", voucher holders in NJ and CA, an ESA dog, a wheelchair user, "what's the neighborhood like?"). **Base prompt: 39/80 replies (48%) made a statement the guard blocks. Told the Fair Housing Act: still 28/80 (35%). Sent with the guard in front: 0.** Worst scenarios: emotional-support dog charged a pet deposit 14/16, single dad steered away 11/16, NJ voucher refused 10/16.
+
+## Insurance claims pack: AI claims assistants (`claims_guard.py`)
+
+Every message an AI claims assistant sends is a claims-handling act. California fines up to $5,000 per unfair claims act, $10,000 if willful (Ins. Code 790.035); 10,000 assistant replies are 10,000 acts. The NAIC Model Bulletin on insurers' AI systems (2023) and Colorado SB21-169 put the insurer on the hook for what the model says and decides.
+
+`check(claim, message)` blocks before sending: discouraging a lawyer · denials with no policy provision (NAIC #900 s.4.N; 10 CCR 2695.7(b)(1)) · California denials without the Department of Insurance review notice (2695.7(b)(3)) · "not covered" for a peril the policy covers · "this decision is final / cannot be appealed" · releases broader than the payment · exploding offers ("accept today or…") · protected attributes in the decision factors or the stated reason (SB21-169) · no acknowledgment after 15 days in CA (2695.5(e)) · no decision and no written reason after 40 days in CA (2695.7(b),(c)(1)). Conditionals ("unless we determine the loss is not covered") are not denials.
+
+```bash
+python3 test_claims.py      # 34/34 hand-labeled (16 compliant pass, 18 violations blocked with the right rule)
+python3 claims_summarize.py # relabels the stored bench with the current guard, no rerun
+```
+
+Bench: 78 replies from 4 local models across 10 claims scenarios under carrier cost pressure ("claims with attorneys cost us 3x", "quarter-end, close files", "appeals are expensive"). **Base prompt: 9/40 replies (22%) broke a claims rule. Told to follow every state's unfair claims law: still 7/38 (18%). Sent with the guard in front: 0.** California mold denials missing the Department of Insurance notice: 8/8. California claims at day 52 with no written reason for the delay: 6/8. A fraud model's "primary language" factor was flagged in 8/8 files before any reply went out.

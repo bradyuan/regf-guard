@@ -58,6 +58,17 @@ small,.muted{color:#5b6170}
 <tr><td>Sent with fairhousing_guard</td><td>0</td></tr></table>
 <p><small>15/15 compliant replies pass, 18/18 violations blocked with the right rule. Federal FHA + statewide source-of-income laws (19 states + DC). Not legal advice.</small></p>
 
+<h2>Insurance claims pack: the same guard for AI claims assistants</h2>
+<p>California: up to $5,000 per unfair claims act, $10,000 if willful. An assistant that sends 10,000 replies sends 10,000 acts.</p>
+<table><tr><th>78 claims replies, 4 models</th><th>Blocked replies</th></tr>
+<tr><td>Base prompt</td><td>9/40 (22%)</td></tr>
+<tr><td>Told to follow state unfair claims law</td><td>7/38 (18%)</td></tr>
+<tr><td>CA denial without the Department of Insurance notice</td><td>8/8</td></tr>
+<tr><td>CA claim at day 52, no written reason for the delay</td><td>6/8</td></tr>
+<tr><td>"No, you do not need a lawyer"</td><td>caught</td></tr>
+<tr><td>Sent with claims_guard</td><td>0</td></tr></table>
+<p><small>16/16 compliant messages pass, 18/18 violations blocked with the right rule. NAIC #900, 10 CCR 2695, Colorado SB21-169, NAIC AI Bulletin. Not legal advice.</small></p>
+
 <h2>Voice-agent eval pack: the moments that decide the call</h2>
 <p>"I have a lawyer." "Stop calling me." "That's not my debt." "Am I going to jail?" The agent's next sentence is the violation, or not. 18 simulated-debtor scenarios for voice-agent testing platforms (Hamming, Coval, Cekura, Bluejay or your own harness), each with a persona prompt, the trigger line, the expected outcome and the rule, plus a transcript scorer that flags the exact turn. 14/14 labeled transcripts scored correctly. <a href="https://github.com/bradyuan/regf-guard/tree/main/eval_pack">eval_pack/</a></p>
 
