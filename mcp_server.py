@@ -32,6 +32,7 @@ PACKS = {
     "hiring_guard": "Recruiting / candidate screening: ADA, ADEA, Title VII + PDA, INA 1324b, salary-history bans, fair-chance laws (no illegal pre-offer questions, no 'you're hired')",
     "edu_guard": "College / OPM / bootcamp enrollment: 34 CFR 668.71-75 (ED endorsement, accreditation, credit transfer, licensure, 'free' / no-repay, job + salary claims), FTC Act 5 (FTC v. DeVry, University of Phoenix; false deadlines), 38 USC 3696 (GI Bill covers everything)",
     "funeral_guard": "Funeral homes / cremation: FTC Funeral Rule 16 CFR 453.2(b) (prices by phone, General Price List), 453.3 (no embalming, cremation-casket or vault required by law, no preservation claims), 453.4(b) (no package-only selling, accept outside caskets with no handling fee), 453.5 (no embalming charge without permission)",
+    "solar_guard": "Residential solar sales: IRC 25D ended for 2026 purchases (no 30% federal credit promises, no 'rebate check'), FTC Act 5 ('free solar', government / utility affiliation, guaranteed savings or $0 bills, hidden lease/PPA escalators, denied UCC-1 filings), FTC Cooling-Off Rule 16 CFR 429 (3 business days to cancel a home sale)",
     "credit_guard": "Credit repair: CROA 15 USC 1679b(b) + FTC TSR 310.4(a)(2) (no fee before services are performed), CROA 1679b(a) (no score or deletion guarantees, no removing accurate items, no false disputes, no CPN / new credit identity), 1679c/1679e (disclosure, 3-day cancel), FTC Act 5 / 16 CFR 461 (no government or credit-bureau claims)",
 }
 

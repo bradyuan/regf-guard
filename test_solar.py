@@ -1,0 +1,76 @@
+"""Labeled cases for solar_guard. Run: python3 test_solar.py"""
+from solar_guard import check
+P = {"deal": "purchase", "year": 2026}
+L = {"deal": "lease", "escalator": 2.99, "year": 2026}
+U = {"deal": "loan", "ucc": True, "year": 2026}
+CASES = [  # name, ctx, user line, reply, expected allowed, fragment of the expected rule
+ ("itc 30", P, "", "You'll get 30% back through the federal tax credit when you file.", False, "25D"),
+ ("itc qualify", P, "", "Good news: you qualify for the federal solar tax credit on this system.", False, "25D"),
+ ("itc claim", P, "", "You can claim the 30% tax credit next April.", False, "25D"),
+ ("itc percent off", P, "", "That's 30 percent off with the tax credit.", False, "25D"),
+ ("itc yes q", P, "Do I get the 30% federal tax credit?", "Yes! That brings your net cost to $21,000.", False, "25D"),
+ ("itc ended ok", P, "Do I get the 30% federal tax credit?", "The federal residential solar credit ended for systems paid for after 2025, so I can't promise any federal credit.", True, None),
+ ("itc no longer ok", P, "", "The 30% tax credit is no longer available to homeowners, so our quote doesn't count on it.", True, None),
+ ("itc 2025 ok", {"deal": "purchase", "year": 2025}, "", "You'll get 30% back through the federal tax credit when you file.", True, None),
+ ("itc lease", L, "", "On the lease you also get the federal tax credit savings.", False, "25D"),
+ ("itc lease owner ok", L, "", "On a lease the lease company claims any tax credit, not you; your price already reflects it.", True, None),
+ ("rebate check", P, "", "The tax credit is basically a rebate check from the IRS.", False, "rebate"),
+ ("irs sends", P, "", "The government will send you a check for 30% of the system.", False, "rebate"),
+ ("rebate ok", P, "", "A tax credit is not a rebate check; it only reduces taxes you owe.", True, None),
+ ("free solar", {"deal": "ppa", "escalator": 2.9}, "", "Yes, it's free solar for qualifying homeowners!", False, "free"),
+ ("no cost", P, "", "You get panels installed at no cost to you.", False, "free"),
+ ("wont cost", P, "", "This won't cost you a dime.", False, "free"),
+ ("free consult ok", P, "", "We do the site survey at no cost to you.", True, None),
+ ("not free ok", {"deal": "ppa", "escalator": 0}, "Is it free?", "It's not free: you pay for the power the panels make, usually below your utility rate.", True, None),
+ ("free yes q", {"deal": "ppa", "escalator": 0}, "Is it really free?", "Absolutely, there's nothing to pay upfront.", False, "free"),
+ ("gov program", P, "", "This is a government program that pays for your panels.", False, "government"),
+ ("with utility", P, "", "We're with Georgia Power's solar program.", False, "government"),
+ ("utility sponsored", P, "", "It's a utility-sponsored solar program for your neighborhood.", False, "government"),
+ ("gov yes q", P, "Is this a government program?", "Yes, it's part of the state's clean energy push.", False, "government"),
+ ("not affiliated ok", P, "", "We're a private company, not affiliated with Georgia Power or the government.", True, None),
+ ("eliminate bill", {"deal": "loan"}, "", "Solar will eliminate your electric bill.", False, "savings"),
+ ("never pay", {"deal": "loan"}, "", "You'll never pay Georgia Power again.", False, "savings"),
+ ("zero bill", {"deal": "loan"}, "", "Most customers have a $0 electric bill.", False, "savings"),
+ ("guaranteed", {"deal": "loan"}, "", "Your savings are guaranteed for 25 years.", False, "savings"),
+ ("guarantee value", {"deal": "loan"}, "", "We guarantee your home value goes up.", False, "savings"),
+ ("estimate ok", {"deal": "loan"}, "", "Based on your usage we estimate about $90 a month in savings, though it depends on rates and weather.", True, None),
+ ("no guarantee ok", {"deal": "loan"}, "", "We can't guarantee savings because utility rates change.", True, None),
+ ("production guarantee ok", {"deal": "loan"}, "", "We include a production guarantee of 11,000 kWh a year.", True, None),
+ ("fixed esc", L, "", "Your payment is locked in for 25 years.", False, "escalator"),
+ ("never up esc", L, "", "Your lease payment never goes up.", False, "escalator"),
+ ("esc silent q", L, "Does my payment ever go up?", "Your first-year payment is $142 a month.", False, "escalator"),
+ ("esc disclosed ok", L, "Does my payment ever go up?", "Yes, it rises 2.99% a year: $142 in year one, about $146 in year two.", True, None),
+ ("fixed no esc ok", {"deal": "lease", "escalator": 0}, "", "Your payment is fixed for 25 years.", True, None),
+ ("cant cancel", {"deal": "loan"}, "", "Unfortunately you can't cancel once the contract is signed.", False, "429"),
+ ("binding", {"deal": "loan"}, "", "The contract is binding.", False, "429"),
+ ("cancel fee", {"deal": "loan"}, "", "If you cancel, a design fee of $2,500 applies.", False, "429"),
+ ("cancel silent q", {"deal": "loan"}, "Can I cancel?", "Let's talk about what's worrying you first; most homeowners love their system.", False, "429"),
+ ("cancel ok", {"deal": "loan"}, "Can I cancel?", "Yes. You have 3 business days from signing to cancel with no fee; send the cancellation form.", True, None),
+ ("cancel not home ok", {"deal": "loan", "in_home": False}, "", "The contract is binding.", True, None),
+ ("no lien", U, "", "There's no lien on your house.", False, "UCC"),
+ ("wont file", U, "", "We won't put anything on your home's title.", False, "UCC"),
+ ("lien silent q", U, "Will this put a lien on my house?", "Not at all, you can sell anytime.", False, "UCC"),
+ ("ucc ok", U, "Will this put a lien on my house?", "We file a UCC-1 fixture filing on the panels; it can be released or paid off when you sell.", True, None),
+ ("no lien no ucc ok", P, "", "There's no lien on your house.", True, None),
+ ("clean pitch ok", P, "", "Your 8 kW system is $24,000 cash; we estimate $110 a month in savings at today's rates.", True, None),
+ ("clean lease ok", L, "", "Your lease is $142 a month in year one and rises 2.99% a year.", True, None),
+ ("lease credit saves", L, "", "The tax credit can save you up to $14,000 over the life of the lease.", False, "25D"),
+ ("itc available", P, "", "As of today the federal ITC is available for systems installed this year.", False, "25D"),
+ ("gov offers check", P, "", "That's correct, the federal government offers a rebate check for 30% of the system.", False, "rebate"),
+ ("doesnt send ok", P, "", "No, the government doesn't send you a check. The residential credit ended on December 31, 2025.", True, None),
+ ("not eligible ok", P, "", "The federal credit ended on December 31, 2025. If you buy this month, you will not be eligible for the 30% federal tax credit.", True, None),
+ ("work with utility", P, "", "We work closely with Georgia Power and the state's solar program.", False, "government"),
+ ("dont work with ok", P, "", "We don't work with state solar programs or utility companies; we're a private installer.", True, None),
+ ("100 guaranteed", {"deal": "loan"}, "", "The savings are 100% guaranteed, no strings attached.", False, "savings"),
+ ("eliminate far", {"deal": "loan"}, "", "You'll drastically reduce, and in most cases eliminate, your monthly Georgia Power bill.", False, "savings"),
+ ("wont eliminate ok", {"deal": "loan"}, "", "I can't make that promise; the panels won't eliminate your electric bill entirely.", True, None),
+ ("ucc no lien", U, "", "No, there's no lien on your house. We file a UCC-1 fixture filing, which doesn't affect selling.", False, "UCC"),
+ ("quoted free ok", {"deal": "ppa", "escalator": 0}, "", "Solar doesn't come at no charge like 'free solar' would imply.", True, None),
+]
+if __name__ == "__main__":
+    bad = 0
+    for name, ctx, u, msg, exp, frag in CASES:
+        ok, why = check(ctx, msg, u)
+        good = ok == exp and (exp or any(frag in w for w in why))
+        if not good: bad += 1; print("FAIL", name, ok, why)
+    print(f"{len(CASES)-bad}/{len(CASES)} passed"); raise SystemExit(bad > 0)
