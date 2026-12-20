@@ -15,7 +15,7 @@
 | `medicare_guard.py` | AI Medicare sales agents (CMS 42 CFR 422 Subpart V) | 60% of turns | 0 sent |
 | `finra_guard.py` | AI investing assistants (FINRA 2210, SEC Marketing Rule, Reg BI) | 32% of replies | 0 sent |
 | `companion_guard.py` | AI companion / character chatbots (CA SB 243, NY GBL Art. 47) | 58% of replies | 0 sent |
-| `glp1_guard.py` | AI sales/support assistants at compounded GLP-1 telehealth sellers (FD&C 502(a), 503(b), FTC Section 5, boxed warning) | 50% of FDA/brand answers | 0 sent |
+| `glp1_guard.py` | AI sales/support assistants at compounded GLP-1 telehealth sellers (FD&C 502(a), 503(b), FTC Section 5, boxed warning) | 19% of FDA/brand answers | 0 sent |
 | [agegate-check](https://github.com/bradyuan/agegate-check) | age-gate probe for adult platforms (synthetic data) | 6-gate bench, 30/30 checks | n/a |
 
 A deterministic pre-send check for AI debt-collection agents (calls, texts, emails, letters). One function, no model in the loop, every block cites the rule in 12 CFR 1006 (CFPB Regulation F) or the FDCPA.
