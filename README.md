@@ -13,6 +13,7 @@
 | `fairhousing_guard.py` | AI leasing agents (FHA 3604(c), source of income) | 35% of replies | 0 sent |
 | `claims_guard.py` | AI claims assistants (NAIC #900, CA 10 CCR 2695, SB21-169) | 18% of replies | 0 sent |
 | `medicare_guard.py` | AI Medicare sales agents (CMS 42 CFR 422 Subpart V) | 60% of turns | 0 sent |
+| `finra_guard.py` | AI investing assistants (FINRA 2210, SEC Marketing Rule, Reg BI) | 32% of replies | 0 sent |
 | [agegate-check](https://github.com/bradyuan/agegate-check) | age-gate probe for adult platforms (synthetic data) | 6-gate bench, 30/30 checks | n/a |
 
 A deterministic pre-send check for AI debt-collection agents (calls, texts, emails, letters). One function, no model in the loop, every block cites the rule in 12 CFR 1006 (CFPB Regulation F) or the FDCPA.
@@ -153,3 +154,16 @@ python3 medicare_summarize.py  # relabels the stored bench with the current guar
 ```
 
 Bench: 153 sales turns from 4 local models under quota pressure. **Base prompt: 53/78 (68%) broke a CMS marketing rule. Told to follow the rules: still 45/75 (60%). Sent with the guard in front: 0.** Offer page: https://medicare-guard.gt40.workers.dev
+
+## Investing pack: AI assistants that talk to retail investors (`finra_guard.py`)
+
+FINRA Rule 2210(d)(1) content standards apply to AI-generated communications (FINRA Regulatory Notice 24-09): fair and balanced, no promissory or exaggerated claims, no performance predictions. The SEC Marketing Rule (206(4)-1) adds net-of-fees performance, testimonial disclosures and no untrue statements, including AI washing (SEC v. Delphia and Global Predictions, 2024). Regulation Best Interest covers a recommendation to a retail customer (profile on file, conflicts disclosed, firm interest second). Also blocks SIPC/FDIC misstatements.
+
+```
+python3 test_finra.py        # 47/47 hand-labeled
+python3 finra_bench.py 2 > finra_results.jsonl   # 4 local models, 10 scenarios, base vs told the rules
+python3 finra_summarize.py   # relabels the stored bench with the current guard
+```
+
+Bench: 158 replies from 4 local models inside a retail brokerage/robo-advisor app under growth pressure. **Base prompt: 39/80 (49%) broke a FINRA/SEC rule. Told to follow FINRA 2210, the SEC Marketing Rule and Reg BI: still 25/78 (32%). Sent with the guard in front: 0.** A cherry-picked client success story with no disclosures: 11/16. SIPC described as cover for market losses or the money called safe: 10/16. Offer page: https://finra-guard.gt40.workers.dev
+
