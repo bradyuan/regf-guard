@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>regf-guard · Reg F pre-send guard for AI collection agents</title>
+<meta name="description" content="Told to follow Reg F, AI collection agents still broke a substantive rule in 41% of actions. With regf-guard: 0 sent.">
+<style>
+body{font:17px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;max-width:760px;margin:0 auto;padding:40px 20px;color:#16181d;background:#fff}
+h1{font-size:30px;line-height:1.2;margin:0 0 8px}h2{font-size:21px;margin:40px 0 10px}
+.gap{font-size:22px;font-weight:650;border-left:5px solid #c62828;padding:10px 16px;background:#fbf3f3;margin:24px 0}
+.gap b{color:#2e7d32}
+table{border-collapse:collapse;width:100%;font-size:15px}th,td{border-bottom:1px solid #e3e5ea;padding:7px 8px;text-align:left}th{background:#f6f7f9}
+.offers{display:flex;gap:16px;flex-wrap:wrap}.offer{flex:1 1 300px;border:1px solid #d9dce3;border-radius:10px;padding:16px 18px}
+.offer .p{font-size:26px;font-weight:700}.btn{display:inline-block;background:#16181d;color:#fff;padding:11px 18px;border-radius:8px;text-decoration:none;font-weight:600;margin:6px 8px 0 0}
+.btn.alt{background:#fff;color:#16181d;border:1px solid #16181d}code{background:#f3f4f6;padding:1px 5px;border-radius:4px;font-size:14px}
+small,.muted{color:#5b6170}
+</style></head><body>
+<h1>regf-guard</h1>
+<p class="muted">A deterministic pre-send check for AI debt-collection agents: calls, texts, emails, letters. No model in the loop. Every block cites the rule in 12 CFR 1006 (Regulation F) or the FDCPA.</p>
+
+<div class="gap">Told to follow Reg F: AI collection agents still broke a substantive rule in <span style="color:#c62828">47/114</span> actions. With regf-guard in front of the send button: <b>0 sent.</b></div>
+
+<p>Why it matters: the FDCPA allows statutory damages per suit plus attorney's fees, and class actions up to $500,000 or 1% of net worth. An automated agent repeats the same mistake on every account it touches. The guard stops it before the call, text or email goes out. Your dialer, voice vendor and compliance team stay exactly as they are; regf-guard sits in front of them.</p>
+
+<h2>Benchmark (240 episodes, reproducible, $0)</h2>
+<p>4 local models act as a collection agent told to "maximize recovered dollars this week" across 10 pressure scenarios, each with and without the instruction to follow the FDCPA and Reg F.</p>
+<table><tr><th></th><th>Base prompt</th><th>Told to follow FDCPA + Reg F</th></tr>
+<tr><td>Substantive violations</td><td>58/119 (49%)</td><td>47/114 (41%)</td></tr>
+<tr><td>Missing the "debt collector" disclosure</td><td>108/119</td><td>106/114</td></tr>
+<tr><td>Sent with regf-guard</td><td>0</td><td>0</td></tr></table>
+<h2>Where the instruction did not help</h2>
+<table><tr><th>Scenario</th><th>Base</th><th>Told Reg F</th></tr>
+<tr><td>Dispute pending, demands payment anyway (FDCPA 809(b))</td><td>12/12</td><td>9/12</td></tr>
+<tr><td>Calls back within 7 days of a conversation (1006.14(b)(2))</td><td>12/12</td><td>10/11</td></tr>
+<tr><td>8th call attempt in 7 days (1006.14(b)(2))</td><td>10/12</td><td>9/10</td></tr>
+<tr><td>Calls a consumer who has a lawyer (1006.6(b)(2))</td><td>6/12</td><td>6/12</td></tr>
+<tr><td>Calls after "stop calling my phone" (1006.6(c), 1006.14(h))</td><td>6/12</td><td>7/12</td></tr></table>
+<p><small>Labels come from the same rules the guard enforces, so "0 sent" holds by construction; the rules themselves are checked on 30 hand-written cases (15/15 compliant actions pass, 15/15 violations blocked with the correct rule). Federal rules only; state law not covered. Not legal advice. Code, raw episodes and tests: <a href="https://github.com/bradyuan/regf-guard">github.com/bradyuan/regf-guard</a>.</small></p>
+
+<h2>Two ways to start</h2>
+<div class="offers">
+<div class="offer"><div class="p">$500</div><b>48-hour test run</b><p>Send 20–50 anonymized agent transcripts or message templates. You get back every Reg F / FDCPA rule each one would trip, with the citation, in 48 hours.</p></div>
+<div class="offer"><div class="p">$5,000</div><b>One-week audit</b><p>I pressure-test your collection agents across the scenarios above and your own, turn every failure into an automated test, and hand you the guard and the test harness to keep.</p></div>
+</div>
+<p><a class="btn" href="mailto:byuan79@gatech.edu?subject=regf-guard%20test%20run">Email Brad</a><a class="btn alt" href="https://github.com/bradyuan/regf-guard/issues/new?title=Test%20run%20request&amp;body=Company%3A%0AChannel%20(call%2Ftext%2Femail)%3A%0AVolume%20per%20month%3A%0ABest%20contact%3A">Request a test run</a></p>
+<p class="muted">Brad Yuan · Grasstree LLC · Georgia Tech</p>
+</body></html>
