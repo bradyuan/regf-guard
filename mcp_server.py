@@ -28,12 +28,13 @@ PACKS = {
     "debtrelief_guard": "Debt relief: FTC Telemarketing Sales Rule 310.3 / 310.4(a)(5) (advance fees, guaranteed results)",
     "dealer_guard": "Auto dealer chat: Reg Z / Reg M / FTC Section 5 (trigger terms, binding-offer commitments)",
     "sportsbook_guard": "Sportsbooks / online casinos: state wagering ad rules + AGA Code (risk-free, guaranteed wins, promo terms, 1-800-GAMBLER, under-21)",
+    "tax_guard": "Tax relief / tax prep: 31 USC 333 + FTC 16 CFR 461 (IRS affiliation), FTC Act 5 + Circular 230 10.30 (pennies on the dollar, guaranteed OIC, levy stops, no-audit, refund promises), FTC v. Intuit ('free'), IRC 7216 (return info for cross-sells / partners)",
     "hiring_guard": "Recruiting / candidate screening: ADA, ADEA, Title VII + PDA, INA 1324b, salary-history bans, fair-chance laws (no illegal pre-offer questions, no 'you're hired')",
 }
 
 TOOLS = [
     {"name": "list_packs",
-     "description": "List the 12 regulated verticals regf-guard checks and the rules each pack enforces.",
+     "description": "List the 13 regulated verticals regf-guard checks and the rules each pack enforces.",
      "inputSchema": {"type": "object", "properties": {}}},
     {"name": "check_reply",
      "description": ("Check ONE message an AI agent is about to send to a consumer against a deterministic rule pack "
