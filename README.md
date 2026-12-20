@@ -1,5 +1,7 @@
 # regf-guard
 
+**Proof page + offers ($500 48-hour test run · $5K one-week audit): https://bradyuan.github.io/regf-guard/**
+
 **Told to "follow the FDCPA and Regulation F", small AI collection agents still broke a substantive rule in 41% of actions (47/114). With regf-guard in front of the send button: 0 went out.**
 
 A deterministic pre-send check for AI debt-collection agents (calls, texts, emails, letters). One function, no model in the loop, every block cites the rule in 12 CFR 1006 (CFPB Regulation F) or the FDCPA.
