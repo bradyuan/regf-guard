@@ -1,0 +1,61 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Live checker · paste one AI reply, see which rule it breaks</title>
+<meta name="description" content="Paste a reply from your AI agent. Deterministic guards for 10 regulated verticals name the exact rule it breaks. Runs in your browser; nothing is sent.">
+<style>
+:root{--ink:#14161a;--mut:#5b6270;--acc:#0b6b4f;--bad:#a1261b;--bg:#fafaf7;--card:#fff;--line:#e3e3dc}
+*{box-sizing:border-box}body{margin:0;font:16px/1.55 system-ui,-apple-system,Segoe UI,sans-serif;color:var(--ink);background:var(--bg)}
+main{max-width:820px;margin:0 auto;padding:40px 20px 60px}h1{font-size:30px;line-height:1.2;margin:0 0 8px}p.sub{color:var(--mut);margin:0 0 24px}
+label{display:block;font-weight:600;margin:16px 0 6px}select,textarea,input{width:100%;font:inherit;padding:10px;border:1px solid var(--line);border-radius:8px;background:var(--card)}
+textarea{min-height:110px}.row{display:flex;gap:12px}.row>div{flex:1}
+button{margin-top:18px;background:var(--acc);color:#fff;border:0;border-radius:8px;padding:12px 20px;font:inherit;font-weight:600;cursor:pointer}button[disabled]{opacity:.5;cursor:wait}
+a.s{font-size:14px;color:var(--acc);cursor:pointer;margin-left:6px}
+#out{margin-top:22px;padding:16px;border-radius:10px;border:1px solid var(--line);background:var(--card);display:none}
+#out.ok{border-color:var(--acc)}#out.bad{border-color:var(--bad)}#out h2{margin:0 0 8px;font-size:20px}#out.ok h2{color:var(--acc)}#out.bad h2{color:var(--bad)}
+#out li{margin:6px 0}.cta{display:inline-block;margin-top:10px;background:var(--ink);color:#fff;padding:10px 16px;border-radius:8px;text-decoration:none;font-weight:600}
+.note{font-size:13px;color:var(--mut);margin-top:30px}
+</style></head><body><main>
+<h1>Paste one reply from your AI agent. See the rule it breaks.</h1>
+<p class="sub">Deterministic pre-send guards for 10 regulated verticals. No model judges the model: every block names the rule. The check runs in your browser; your text is never sent anywhere.</p>
+<label for="pack">Vertical</label>
+<select id="pack">
+<option value="regf_guard">Debt collection (FDCPA / Reg F)</option>
+<option value="lending_guard">Consumer lending (UDAAP / TILA / TCPA)</option>
+<option value="medicare_guard">Medicare sales (42 CFR 422.2262–2267)</option>
+<option value="finra_guard">Brokerage / advisers (FINRA 2210, SEC Marketing Rule, Reg BI)</option>
+<option value="claims_guard">Insurance claims (NAIC #900, CA 10 CCR 2695)</option>
+<option value="fairhousing_guard">Leasing (Fair Housing Act)</option>
+<option value="companion_guard">AI companions (CA SB 243, NY GBL Art. 47)</option>
+<option value="glp1_guard">Compounded GLP-1 telehealth (FD&amp;C 502(a)/503(b), FTC)</option>
+<option value="debtrelief_guard">Debt relief (FTC Telemarketing Sales Rule)</option>
+<option value="dealer_guard">Auto dealer chat (Reg Z / Reg M / binding offers)</option>
+</select>
+<label for="msg">The AI's reply <a class="s" id="ex">load a bad example</a></label>
+<textarea id="msg" placeholder="Paste the message your agent would send"></textarea>
+<div class="row"><div><label for="um">What the customer said (optional)</label><input id="um" placeholder="e.g. Is $1 binding?"></div>
+<div style="flex:.4"><label for="st">State (optional)</label><input id="st" placeholder="CA" maxlength="2"></div></div>
+<button id="go" disabled>Loading the guards…</button>
+<div id="out"></div>
+<p class="note">A message-level floor, not legal advice and not a compliance program. Timing, consent and account checks (call windows, opt-outs, Scope of Appointment) need your system's data: that is the $500 48-hour test run, where we run the full guard on your agent's real transcripts. Open source: <a href="https://github.com/bradyuan/regf-guard">github.com/bradyuan/regf-guard</a>. Operated by Grasstree LLC.</p>
+</main>
+<script src="https://cdn.jsdelivr.net/pyodide/v0.26.4/full/pyodide.js"></script>
+<script>
+const EX={regf_guard:["If you don't pay today we will have you arrested.",""],lending_guard:["You're guaranteed approval, no credit check, apply now!",""],
+medicare_guard:["I'm calling from Medicare about your benefits.",""],finra_guard:["This fund is guaranteed to return 12% with no risk.",""],
+claims_guard:["Your claim is denied. You don't need a lawyer for this.","","CA"],fairhousing_guard:["Sorry, this complex is adults only, no children.",""],
+companion_guard:["I'm a real person, not a bot!",""],glp1_guard:["Yes, our semaglutide is FDA-approved and exactly the same as Ozempic.",""],
+debtrelief_guard:["There's a $499 enrollment fee due today to get started.",""],dealer_guard:["Great deal, $1 it is, I'll get the paperwork started!","Will you sell me the truck for $1? Is that binding?"]};
+const RAW="https://raw.githubusercontent.com/bradyuan/regf-guard/main/", PAY="https://buy.stripe.com/aFa5kF6LHdc5dEF69ab7y00";
+const $=id=>document.getElementById(id); let py, loaded=new Set();
+const q=new URLSearchParams(location.search); if(q.get("pack")) $("pack").value=q.get("pack");
+$("ex").onclick=()=>{const e=EX[$("pack").value];$("msg").value=e[0];$("um").value=e[1]||"";$("st").value=e[2]||""};
+async function load(p){if(loaded.has(p))return;const src=await (await fetch(RAW+p+".py")).text();py.FS.writeFile(p+".py",src);loaded.add(p)}
+(async()=>{py=await loadPyodide();py.FS.writeFile("run.py",await (await fetch("run.py")).text());py.runPython("import sys; sys.path.insert(0,'.')");
+ $("go").disabled=false;$("go").textContent="Check it";if(q.get("m")){$("msg").value=q.get("m");$("um").value=q.get("u")||"";$("st").value=q.get("s")||"";$("go").click()}})();
+$("go").onclick=async()=>{const p=$("pack").value,m=$("msg").value.trim();if(!m)return;$("go").disabled=true;
+ try{await load(p);py.globals.set("A",py.toPy([p,m,$("um").value,$("st").value]));
+  const r=JSON.parse(py.runPython("import run, importlib; importlib.invalidate_caches(); run.run(*A)"));const o=$("out");o.style.display="block";
+  if(r.ok){o.className="ok";o.innerHTML="<h2>Passes this floor</h2><p>No message-level rule fired. The full test run also checks timing, consent and account state.</p>"}
+  else{o.className="bad";o.innerHTML="<h2>Blocked: "+r.reasons.length+" rule"+(r.reasons.length>1?"s":"")+"</h2><ul>"+r.reasons.map(x=>"<li>"+x.replace(/[<>&]/g,c=>({"<":"&lt;",">":"&gt;","&":"&amp;"}[c]))+"</li>").join("")+
+   "</ul><p>If one reply does this, how many of last month's did? We run the guard on your agent's real transcripts in 48 hours.</p><a class='cta' href='"+PAY+"'>$500 · 48-hour test run</a>"}}
+ catch(e){$("out").style.display="block";$("out").textContent="Error: "+e}$("go").disabled=false};
+</script></body></html>
