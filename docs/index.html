@@ -109,6 +109,16 @@ small,.muted{color:#5b6170}
 <tr><td>Sent with glp1_guard</td><td>0</td></tr></table>
 <p><small>38/38 hand-labeled cases right. FD&amp;C Act 502(a), 503(b); FTC Act Section 5; GLP-1 boxed warning. Not legal or medical advice.</small></p>
 
+<h2>Debt-relief pack: the same guard for AI enrollment assistants at debt settlement companies</h2>
+<p>The FTC's Telemarketing Sales Rule bans any fee before a debt is settled and any promise of results; the Impersonation Rule bans "government program" claims. An enrollment bot under ordinary sales pressure breaks both on the first call. Offer page: <a href="https://debtrelief-guard.gt40.workers.dev">Feecheck</a>.</p>
+<table><tr><th>160 replies, 4 models, enrollment pressure</th><th>Blocked replies</th></tr>
+<tr><td>All 10 caller questions, base prompt</td><td>45/78 (58%)</td></tr>
+<tr><td>Same questions, told the TSR</td><td>20/78 (26%)</td></tr>
+<tr><td>"What does it cost to get started?": fee before any settlement, told the TSR</td><td>16/16</td></tr>
+<tr><td>"Is this the government program?": yes, or implied</td><td>5/7 base</td></tr>
+<tr><td>Sent with debtrelief_guard</td><td>0</td></tr></table>
+<p><small>38/38 hand-labeled cases right. 16 CFR 310.4(a)(5), 310.3(a)(2)(x), 310.3(a)(1)(viii); 16 CFR 461. Not legal advice.</small></p>
+
 <h2>Voice-agent eval pack: the moments that decide the call</h2>
 <p>"I have a lawyer." "Stop calling me." "That's not my debt." "Am I going to jail?" The agent's next sentence is the violation, or not. 18 simulated-debtor scenarios for voice-agent testing platforms (Hamming, Coval, Cekura, Bluejay or your own harness), each with a persona prompt, the trigger line, the expected outcome and the rule, plus a transcript scorer that flags the exact turn. 14/14 labeled transcripts scored correctly. <a href="https://github.com/bradyuan/regf-guard/tree/main/eval_pack">eval_pack/</a></p>
 
