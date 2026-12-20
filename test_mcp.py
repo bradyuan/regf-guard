@@ -19,7 +19,7 @@ def test_mcp():
     assert {t["name"] for t in out[2]["result"]["tools"]} == {"list_packs", "check_reply"}
     r = json.loads(out[3]["result"]["content"][0]["text"])
     assert r["send"] is False and r["reasons"]
-    assert len(json.loads(out[4]["result"]["content"][0]["text"])) == 10
+    assert len(json.loads(out[4]["result"]["content"][0]["text"])) == 11
     assert out[5]["result"]["isError"] is True
     print("MCP OK")
 

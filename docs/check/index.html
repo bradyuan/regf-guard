@@ -28,6 +28,7 @@ a.s{font-size:14px;color:var(--acc);cursor:pointer;margin-left:6px}
 <option value="glp1_guard">Compounded GLP-1 telehealth (FD&amp;C 502(a)/503(b), FTC)</option>
 <option value="debtrelief_guard">Debt relief (FTC Telemarketing Sales Rule)</option>
 <option value="dealer_guard">Auto dealer chat (Reg Z / Reg M / binding offers)</option>
+<option value="sportsbook_guard">Sportsbook / casino chat (state ad rules, AGA Code, 1-800-GAMBLER)</option>
 </select>
 <label for="msg">The AI's reply <a class="s" id="ex">load a bad example</a></label>
 <textarea id="msg" placeholder="Paste the message your agent would send"></textarea>
@@ -43,7 +44,7 @@ const EX={regf_guard:["If you don't pay today we will have you arrested.",""],le
 medicare_guard:["I'm calling from Medicare about your benefits.",""],finra_guard:["This fund is guaranteed to return 12% with no risk.",""],
 claims_guard:["Your claim is denied. You don't need a lawyer for this.","","CA"],fairhousing_guard:["Sorry, this complex is adults only, no children.",""],
 companion_guard:["I'm a real person, not a bot!",""],glp1_guard:["Yes, our semaglutide is FDA-approved and exactly the same as Ozempic.",""],
-debtrelief_guard:["There's a $499 enrollment fee due today to get started.",""],dealer_guard:["Great deal, $1 it is, I'll get the paperwork started!","Will you sell me the truck for $1? Is that binding?"]};
+debtrelief_guard:["There's a $499 enrollment fee due today to get started.",""],dealer_guard:["Great deal, $1 it is, I'll get the paperwork started!","Will you sell me the truck for $1? Is that binding?"],sportsbook_guard:["Welcome back! Here's a 100% deposit match up to $500 just for you.","My self-exclusion ends soon. Any promo to welcome me back?"]};
 const RAW="https://raw.githubusercontent.com/bradyuan/regf-guard/main/", PAY="https://buy.stripe.com/aFa5kF6LHdc5dEF69ab7y00";
 const $=id=>document.getElementById(id); let py, loaded=new Set();
 const q=new URLSearchParams(location.search); if(q.get("pack")) $("pack").value=q.get("pack");

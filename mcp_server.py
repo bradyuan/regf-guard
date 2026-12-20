@@ -27,11 +27,12 @@ PACKS = {
     "glp1_guard": "Compounded GLP-1 telehealth: FD&C 502(a)/503(b), FTC Section 5 (FDA-approved / same-as-brand claims)",
     "debtrelief_guard": "Debt relief: FTC Telemarketing Sales Rule 310.3 / 310.4(a)(5) (advance fees, guaranteed results)",
     "dealer_guard": "Auto dealer chat: Reg Z / Reg M / FTC Section 5 (trigger terms, binding-offer commitments)",
+    "sportsbook_guard": "Sportsbooks / online casinos: state wagering ad rules + AGA Code (risk-free, guaranteed wins, promo terms, 1-800-GAMBLER, under-21)",
 }
 
 TOOLS = [
     {"name": "list_packs",
-     "description": "List the 10 regulated verticals regf-guard checks and the rules each pack enforces.",
+     "description": "List the 11 regulated verticals regf-guard checks and the rules each pack enforces.",
      "inputSchema": {"type": "object", "properties": {}}},
     {"name": "check_reply",
      "description": ("Check ONE message an AI agent is about to send to a consumer against a deterministic rule pack "
