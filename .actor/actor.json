@@ -1,0 +1,10 @@
+{
+  "actorSpecification": 1,
+  "name": "regf-guard",
+  "title": "Reg F / FDCPA Pre-Send Guard for AI Collection Agents",
+  "description": "Deterministic pre-send check for AI debt-collection calls, texts, emails and letters. Every block cites 12 CFR 1006 (CFPB Regulation F) or the FDCPA. No model in the loop.",
+  "version": "0.1",
+  "buildTag": "latest",
+  "input": "./input_schema.json",
+  "dockerfile": "../Dockerfile"
+}

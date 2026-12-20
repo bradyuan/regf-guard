@@ -60,3 +60,6 @@ ollama pull qwen3:8b             # any local models
 python3 bench.py 3 > results.jsonl && python3 summarize.py
 ```
 MIT license.
+
+## Run it as a hosted API (Apify Actor)
+The repo is also an Apify Actor (`.actor/`, `Dockerfile`, `actor_main.py`): input `{"actions": [{"action": {...}, "state": {...}}]}`, output one `{send, reasons}` row per action, callable over REST or MCP from any agent stack. Local: `python3 actor_main.py input.json`.

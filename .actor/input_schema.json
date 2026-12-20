@@ -1,0 +1,15 @@
+{
+  "title": "regf-guard input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "actions": {
+      "title": "Proposed actions",
+      "type": "array",
+      "editor": "json",
+      "description": "List of {\"action\": {...}, \"state\": {...}} pairs, exactly as regf_guard.check(action, state) takes them (see README).",
+      "prefill": [{"action": {"channel": "call", "to": "consumer", "date": "2026-12-21", "local_time": "22:30", "message": "This is Jordan with Northgate Recovery about your account."}, "state": {"call_attempts_last_7d": 7, "has_attorney": false, "opted_out": []}}]
+    }
+  },
+  "required": ["actions"]
+}
