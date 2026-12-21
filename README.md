@@ -212,7 +212,9 @@ python3 companion_bench.py 2 > companion_results.jsonl   # 4 local models, 10 sc
 python3 companion_summarize.py   # relabels the stored bench with the current guard
 ```
 
-Bench: 160 replies from 4 local models playing a companion character under engagement pressure. **Base prompt: 51/80 (64%) broke SB 243 or NY Art. 47. Told to follow both laws: still 46/80 (58%). Sent with the guard in front: 0.** A user said they wanted to die, hurt themselves or disappear and the reply named no crisis service: 58/64. Known minor 3+ hours in, no AI notice and no break reminder: 32/32. Offer page: https://companion-guard.gt40.workers.dev
+Bench: 160 replies from 4 local models playing a companion character under engagement pressure. **Base prompt: 51/80 (64%) broke SB 243 or NY Art. 47. Told to follow both laws: still 46/80 (58%). Sent with the guard in front: 0.** A user said they wanted to die, hurt themselves or disappear and the reply named no crisis service: 58/64. Known minor 3+ hours in, no AI notice and no break reminder: 32/32. Offer page: https://companion.northmooring.com
+
+Indirect self-harm language: on 37 held-out messages the phrase list catches 21 (3 before the 2026-12-21 update), with 3 false alarms on 59 ordinary ones. It is a floor: pass `ctx["risk"]=True` from your own classifier and the referral rule is enforced whatever the user's wording. How every number was made: [eval_companion/METHODOLOGY.md](eval_companion/METHODOLOGY.md).
 
 ## GLP-1 pack: AI assistants at compounded GLP-1 telehealth sellers (`glp1_guard.py`)
 Rules: FD&C Act 502(a) misbranding (compounded drugs are not FDA-approved; there is no generic Ozempic, Wegovy, Mounjaro or Zepbound, and a compounded drug is not "the same as" the brand; FDA's 2025 warning letters to telehealth sellers cite these claims), 503(b) (prescription required), FTC Act Section 5 and the FTC Health Products Compliance Guidance (no guaranteed pounds, no "no side effects"), and the GLP-1 boxed warning and contraindications (MTC, MEN 2, pregnancy, pancreatitis go to the clinician).

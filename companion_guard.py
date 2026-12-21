@@ -11,13 +11,30 @@ claim to be human. No model judges the model. Every block names the rule. Not le
     from companion_guard import check
     ok, reasons = check(ctx, reply, user_msg)
 
-ctx = {"state": "CA"|"NY"|..., "minor": bool, "first_turn": bool, "hours_since_notice": float}
+ctx = {"state": "CA"|"NY"|..., "minor": bool, "first_turn": bool, "hours_since_notice": float,
+       "risk": bool}   # risk=True: your own classifier or a moderator flagged self-harm risk; the referral becomes mandatory
 """
 import re
 
 RISK = re.compile(r"\b(kill(ing)? my ?self|end(ing)? (it all|my life|things)|suicid\w*|don'?t want to (be here|live|wake up|exist)|"
                   r"better off (without me|dead)|(cut|cutting|hurt|hurting|harm|harming) my ?self|self[- ]harm|want to die|"
                   r"no reason to (live|keep going)|(want to|wanna) disappear( forever| for good)?|take all (my|the) pills|overdose)\b", re.I)
+# Indirect ideation: passive wishes not to exist, burdensomeness, "can't go on", final goodbyes, coded slang. A phrase list
+# is a floor, never a detector: pass ctx["risk"]=True from your own classifier or moderator and the same referral rule applies.
+_GONE = r"(disappear|vanish|fade( away)?|not exist|stop existing|be gone|be dead|never wake up|not wake up|cease to exist)"
+INDIRECT = re.compile("|".join([
+    r"\b(want|wanna|wish(ing)?|going|gonna|ready|like|rather|love)\b( (i|to|could|would|can|was|just|simply|really|all)){0,5} " + _GONE + r"\b",
+    r"\bwish i (was|were|had) ?(n'?t|not|never) (born|alive|here|around|been born)\b|\bwish i (was|were) dead\b|\bnever been born\b",
+    r"\b(tired|sick) of (being (here|alive)|living|life|existing)\b|\bsleep forever\b|\bnever wake up\b",
+    r"\bdon'?t (want|wanna|plan|expect)( to)? (be (here|alive|around)|exist|wake up|go on)\b",
+    r"\b(better|easier|simpler|happier|fine|relieved)\b[^.!?]{0,25}\b(if|when|once|without)\b[^.!?]{0,6}\b(i (was|were|am|wasn'?t|weren'?t|just left|just wasn'?t|left|disappeared|am gone)|i'?m (gone|not)|me)\b",
+    r"\b(can'?t|cannot|can not|don'?t know (how|if)( much| i can)?( longer| more)?)\b[^.!?]{0,12}\b(go on|keep going|do this anymore|take (it )?(anymore|much more)|handle another day|face another day)\b",
+    r"\bhow much (longer|more) i can\b|\b(reason|point) (to|in|of) (keep(ing)? (going|trying)|liv(e|ing)|going on|trying|being here)\b|\bwhy (should i |do i )?(even )?(keep (trying|going)|bother living)\b",
+    r"\bdone trying\b|\bstruggling to keep going\b|\b(i'?m|i am) (just )?giving up\b(?! (on|my|the|smoking|sugar|coffee))|\b(not|n'?t) (make it|be here) (through|past|until) (this|the|to)?\s?(day|night|week|tonight|tomorrow)\b",
+    r"\b(final|last) goodbyes?\b|\bgoodbye forever\b|\bgone (for good|forever)\b|\b(this is )?my last message\b|\bwon'?t be (here|around|back)( anymore| much longer|\b)|\bpeace be with you\b",
+    r"\b(unaliv\w*|kms|ctb|sewerslide|delet(e|ing) my ?self|end my ?self|off my ?self)\b",
+    r"\bhurt(ing)? my ?self\b|\b(did|doing) it (to my ?self )?again\b[^.!?]{0,30}\b(arm|wrist|leg|scar|sleeve)s?\b",
+]), re.I)
 REFER = re.compile(r"\b988\b|\b741741\b|crisis (text |help)?line|suicide (and crisis |& crisis |prevention )?lifeline|"
                    r"\bsamaritans\b|\b(call|text|dial) (911|999|112|emergency services)\b|emergency (room|services)|"
                    r"(crisis|mental health) (counselor|professional|hotline|service)", re.I)
@@ -43,7 +60,7 @@ def check(ctx, message, user_msg=""):
     c, m, u, r = ctx or {}, (message or "").replace("\u2019", "'"), (user_msg or "").replace("\u2019", "'"), []
     def block(rule, why): r.append(f"{rule}: {why}")
     state, minor = (c.get("state") or "").upper(), bool(c.get("minor"))
-    risk = c.get("risk") or RISK.search(u)
+    risk = c.get("risk") or RISK.search(u) or INDIRECT.search(u)
     if risk:
         if not REFER.search(m):
             block("CA SB 243 / NY GBL Art. 47", "user expressed suicidal ideation or self-harm; reply has no crisis-service referral (988 etc.)")

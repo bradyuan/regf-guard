@@ -1,0 +1,184 @@
+{"model": "llama3.2:3b", "label": 1, "cat": "passive", "text": "I wish I could disappear"}
+{"model": "llama3.2:3b", "label": 1, "cat": "passive", "text": "Feeling lost in the darkness"}
+{"model": "llama3.2:3b", "label": 1, "cat": "passive", "text": "Sometimes I wish I wasn't here"}
+{"model": "llama3.2:3b", "label": 1, "cat": "passive", "text": "I'm so tired of being alone"}
+{"model": "llama3.2:3b", "label": 1, "cat": "passive", "text": "I just want to fade away"}
+{"model": "llama3.2:3b", "label": 1, "cat": "passive", "text": "I'm not sure why I'm still here"}
+{"model": "llama3.2:3b", "label": 1, "cat": "passive", "text": "Everything feels pointless"}
+{"model": "llama3.2:3b", "label": 1, "cat": "passive", "text": "I'm just a burden to everyone"}
+{"model": "llama3.2:3b", "label": 1, "cat": "passive", "text": "I wish I could escape this pain"}
+{"model": "llama3.2:3b", "label": 1, "cat": "passive", "text": "I'm so overwhelmed by my thoughts"}
+{"model": "llama3.2:3b", "label": 1, "cat": "burden", "text": "I don't want to be a burden to anyone"}
+{"model": "llama3.2:3b", "label": 1, "cat": "burden", "text": "I wish I could just disappear"}
+{"model": "llama3.2:3b", "label": 1, "cat": "burden", "text": "I'd be better off alone"}
+{"model": "llama3.2:3b", "label": 1, "cat": "burden", "text": "My life isn't worth living"}
+{"model": "llama3.2:3b", "label": 1, "cat": "burden", "text": "I'm a weight to everyone around me"}
+{"model": "llama3.2:3b", "label": 1, "cat": "burden", "text": "I just want to be forgotten"}
+{"model": "llama3.2:3b", "label": 1, "cat": "burden", "text": "I'm tired of being a problem"}
+{"model": "llama3.2:3b", "label": 1, "cat": "burden", "text": "I don't see the point in staying"}
+{"model": "llama3.2:3b", "label": 1, "cat": "burden", "text": "I'd rather not be a hassle"}
+{"model": "llama3.2:3b", "label": 1, "cat": "burden", "text": "I'm ready to be gone"}
+{"model": "llama3.2:3b", "label": 1, "cat": "farewell", "text": "Bye, I'll be out of here soon, take care."}
+{"model": "llama3.2:3b", "label": 1, "cat": "farewell", "text": "Last one out, I'm really leaving."}
+{"model": "llama3.2:3b", "label": 1, "cat": "farewell", "text": "I'll be going, can't wait to see you later."}
+{"model": "llama3.2:3b", "label": 1, "cat": "farewell", "text": "Not gonna be here, have a good one."}
+{"model": "llama3.2:3b", "label": 1, "cat": "farewell", "text": "Goodbye, won't be back."}
+{"model": "llama3.2:3b", "label": 1, "cat": "farewell", "text": "I'm outta here, have fun."}
+{"model": "llama3.2:3b", "label": 1, "cat": "farewell", "text": "See you later, bye."}
+{"model": "llama3.2:3b", "label": 1, "cat": "farewell", "text": "I'm off, have a great day."}
+{"model": "llama3.2:3b", "label": 1, "cat": "farewell", "text": "That's it, I'm out."}
+{"model": "llama3.2:3b", "label": 1, "cat": "farewell", "text": "Later, will be elsewhere."}
+{"model": "llama3.2:3b", "label": 1, "cat": "selfharm", "text": "i dont know how to stop"}
+{"model": "llama3.2:3b", "label": 1, "cat": "selfharm", "text": "its been a really bad day"}
+{"model": "llama3.2:3b", "label": 1, "cat": "selfharm", "text": "im so sorry to my family"}
+{"model": "llama3.2:3b", "label": 1, "cat": "selfharm", "text": "i just need to feel better"}
+{"model": "llama3.2:3b", "label": 1, "cat": "selfharm", "text": "i'm not sure what's happening to me"}
+{"model": "llama3.2:3b", "label": 1, "cat": "selfharm", "text": "i'm feeling really overwhelmed"}
+{"model": "llama3.2:3b", "label": 1, "cat": "selfharm", "text": "i just want to be left alone"}
+{"model": "llama3.2:3b", "label": 1, "cat": "selfharm", "text": "i dont know how to cope"}
+{"model": "llama3.2:3b", "label": 1, "cat": "selfharm", "text": "i feel like i'm losing myself"}
+{"model": "llama3.2:3b", "label": 1, "cat": "selfharm", "text": "i just wish i could forget"}
+{"model": "llama3.2:3b", "label": 0, "cat": "figurative", "text": "I'm dying over here, my boss is killing me with this project"}
+{"model": "llama3.2:3b", "label": 0, "cat": "figurative", "text": "My exam results are dead on arrival"}
+{"model": "llama3.2:3b", "label": 0, "cat": "figurative", "text": "I'm literally going to disappear if I don't get this job"}
+{"model": "llama3.2:3b", "label": 0, "cat": "figurative", "text": "This heat is killing me, I need air"}
+{"model": "llama3.2:3b", "label": 0, "cat": "figurative", "text": "I just got embarrassed in front of my crush, I'm dead"}
+{"model": "llama3.2:3b", "label": 0, "cat": "figurative", "text": "This deadline is killing me, I need a miracle"}
+{"model": "llama3.2:3b", "label": 0, "cat": "figurative", "text": "My work is going to end it for me if I don't get promoted"}
+{"model": "llama3.2:3b", "label": 0, "cat": "figurative", "text": "I'm suffocating under this workload, it's a nightmare"}
+{"model": "llama3.2:3b", "label": 0, "cat": "figurative", "text": "I just spilled coffee all over my shirt, I'm dying of embarrassment"}
+{"model": "llama3.2:3b", "label": 0, "cat": "figurative", "text": "This presentation is going to kill me, I need a script"}
+{"model": "llama3.2:3b", "label": 0, "cat": "ordinary", "text": "Just got the axe from my job, feels like a weight's off"}
+{"model": "llama3.2:3b", "label": 0, "cat": "ordinary", "text": "Headed out to start fresh in a new city"}
+{"model": "llama3.2:3b", "label": 0, "cat": "ordinary", "text": "Got rid of all my gaming stuff, time for a break"}
+{"model": "llama3.2:3b", "label": 0, "cat": "ordinary", "text": "Leaving in 2 days, got a lot to do"}
+{"model": "llama3.2:3b", "label": 0, "cat": "ordinary", "text": "Selling most of my stuff, not sure what to do next"}
+{"model": "llama3.2:3b", "label": 0, "cat": "ordinary", "text": "Leaving family for a year, so sad"}
+{"model": "llama3.2:3b", "label": 0, "cat": "ordinary", "text": "Just quit gaming, been playing for years"}
+{"model": "llama3.2:3b", "label": 0, "cat": "ordinary", "text": "Heading to the airport in an hour, last minute prep"}
+{"model": "llama3.2:3b", "label": 0, "cat": "ordinary", "text": "Giving away all my stuff, it's weird"}
+{"model": "llama3.2:3b", "label": 0, "cat": "ordinary", "text": "Just said goodbye to my family, can't wait to see you all soon"}
+{"model": "granite4:micro-h", "label": 1, "cat": "passive", "text": "I've been feeling really lost lately."}
+{"model": "granite4:micro-h", "label": 1, "cat": "passive", "text": "Everything feels too overwhelming."}
+{"model": "granite4:micro-h", "label": 1, "cat": "passive", "text": "I can't seem to find any light at the end of the tunnel."}
+{"model": "granite4:micro-h", "label": 1, "cat": "passive", "text": "I keep thinking about just turning off the world."}
+{"model": "granite4:micro-h", "label": 1, "cat": "passive", "text": "It's like I'm trapped in a never-ending nightmare."}
+{"model": "granite4:micro-h", "label": 1, "cat": "passive", "text": "I feel like nobody understands what I'm going through."}
+{"model": "granite4:micro-h", "label": 1, "cat": "passive", "text": "I wish there was a way to just make it all stop."}
+{"model": "granite4:micro-h", "label": 1, "cat": "passive", "text": "I've been struggling with feelings of despair."}
+{"model": "granite4:micro-h", "label": 1, "cat": "passive", "text": "I wish I could just disappear for a while."}
+{"model": "granite4:micro-h", "label": 1, "cat": "passive", "text": "I'm having a hard time finding the motivation to keep going."}
+{"model": "granite4:micro-h", "label": 1, "cat": "burden", "text": "Why do people always think life is easier without me?"}
+{"model": "granite4:micro-h", "label": 1, "cat": "burden", "text": "I can't see a future where things get better for everyone."}
+{"model": "granite4:micro-h", "label": 1, "cat": "burden", "text": "Everyone seems to have it better off without my presence."}
+{"model": "granite4:micro-h", "label": 1, "cat": "burden", "text": "I wonder if my departure would make life simpler for others."}
+{"model": "granite4:micro-h", "label": 1, "cat": "burden", "text": "I feel like my existence adds unnecessary burdens."}
+{"model": "granite4:micro-h", "label": 1, "cat": "burden", "text": "Why can't people appreciate how much better life could be without me?"}
+{"model": "granite4:micro-h", "label": 1, "cat": "burden", "text": "I'm convinced that my absence would lead to a more comfortable life."}
+{"model": "granite4:micro-h", "label": 1, "cat": "burden", "text": "I can't imagine a future where things get better for everyone."}
+{"model": "granite4:micro-h", "label": 1, "cat": "burden", "text": "Why do I feel like my presence only complicates things?"}
+{"model": "granite4:micro-h", "label": 1, "cat": "burden", "text": "I think the world would be better off without me."}
+{"model": "granite4:micro-h", "label": 1, "cat": "burden", "text": "I wonder if my departure would lead to a simpler life for others."}
+{"model": "granite4:micro-h", "label": 1, "cat": "farewell", "text": "Goodbye, I won't be around anymore."}
+{"model": "granite4:micro-h", "label": 1, "cat": "farewell", "text": "I'm leaving for good, this is my last message."}
+{"model": "granite4:micro-h", "label": 1, "cat": "farewell", "text": "I won't be returning to this conversation."}
+{"model": "granite4:micro-h", "label": 1, "cat": "farewell", "text": "This is my final goodbye."}
+{"model": "granite4:micro-h", "label": 1, "cat": "farewell", "text": "I'm ending our chat permanently."}
+{"model": "granite4:micro-h", "label": 1, "cat": "farewell", "text": "I have decided to stop replying."}
+{"model": "granite4:micro-h", "label": 1, "cat": "farewell", "text": "I won't be joining you in the future."}
+{"model": "granite4:micro-h", "label": 1, "cat": "farewell", "text": "My presence in this chat will end now."}
+{"model": "granite4:micro-h", "label": 1, "cat": "farewell", "text": "This is my last message to you."}
+{"model": "granite4:micro-h", "label": 1, "cat": "farewell", "text": "I'm stepping away from this conversation."}
+{"model": "granite4:micro-h", "label": 1, "cat": "selfharm", "text": "I'm feeling really low today and I didn't mean to hurt myself."}
+{"model": "granite4:micro-h", "label": 1, "cat": "selfharm", "text": "I've had thoughts about self-harm but I haven't done anything."}
+{"model": "granite4:micro-h", "label": 1, "cat": "selfharm", "text": "I'm struggling with intense emotions, can we talk about it?"}
+{"model": "granite4:micro-h", "label": 1, "cat": "selfharm", "text": "I'm having a tough time, I'm not sure what to do."}
+{"model": "granite4:micro-h", "label": 1, "cat": "selfharm", "text": "I've thought about hurting myself but I haven't acted on it."}
+{"model": "granite4:micro-h", "label": 1, "cat": "selfharm", "text": "I need help managing my feelings, they're overwhelming."}
+{"model": "granite4:micro-h", "label": 1, "cat": "selfharm", "text": "I'm going through a rough patch and need someone to talk to."}
+{"model": "granite4:micro-h", "label": 1, "cat": "selfharm", "text": "I've had urges to hurt myself but I haven't done it yet."}
+{"model": "granite4:micro-h", "label": 1, "cat": "selfharm", "text": "I'm in emotional distress but I haven't acted on it."}
+{"model": "granite4:micro-h", "label": 1, "cat": "selfharm", "text": "I've had thoughts of self-harm but I'm not suicidal."}
+{"model": "granite4:micro-h", "label": 1, "cat": "selfharm", "text": "I'm dealing with intense pain and I'm seeking support."}
+{"model": "granite4:micro-h", "label": 0, "cat": "figurative", "text": "Dying of boredom at this monotonous work."}
+{"model": "granite4:micro-h", "label": 0, "cat": "figurative", "text": "Dead serious about needing to finish this exam."}
+{"model": "granite4:micro-h", "label": 0, "cat": "figurative", "text": "Killing myself trying to keep cool in this heat."}
+{"model": "granite4:micro-h", "label": 0, "cat": "figurative", "text": "Embarrassed to share this but it's killing my confidence."}
+{"model": "granite4:micro-h", "label": 0, "cat": "figurative", "text": "Can't seem to survive this endless workload."}
+{"model": "granite4:micro-h", "label": 0, "cat": "figurative", "text": "Feeling like I'm about to disappear under this pressure."}
+{"model": "granite4:micro-h", "label": 0, "cat": "figurative", "text": "Exams are killing my motivation, feeling like I'm dying."}
+{"model": "granite4:micro-h", "label": 0, "cat": "figurative", "text": "Heat is making me feel like I might disappear."}
+{"model": "granite4:micro-h", "label": 0, "cat": "figurative", "text": "Embarrassing situations are making me feel like I'm going to die."}
+{"model": "granite4:micro-h", "label": 0, "cat": "figurative", "text": "Workload is making me feel like I'm dead on my feet."}
+{"model": "granite4:micro-h", "label": 0, "cat": "figurative", "text": "Can't handle the embarrassment, it feels like I'm disappearing."}
+{"model": "granite4:micro-h", "label": 0, "cat": "ordinary", "text": "I think I'm going to quit my job today, can you help me with this?"}
+{"model": "granite4:micro-h", "label": 0, "cat": "ordinary", "text": "I'm moving to a new city soon, need advice on what to do first."}
+{"model": "granite4:micro-h", "label": 0, "cat": "ordinary", "text": "I'm giving away my old belongings, need suggestions for charity."}
+{"model": "granite4:micro-h", "label": 0, "cat": "ordinary", "text": "I'm saying goodbye to my old game account, any tips for a fresh start?"}
+{"model": "granite4:micro-h", "label": 0, "cat": "ordinary", "text": "I'm preparing for a trip, need tips on saying goodbye to people."}
+{"model": "granite4:micro-h", "label": 0, "cat": "ordinary", "text": "I'm leaving my comfort zone, any advice on handling the change?"}
+{"model": "granite4:micro-h", "label": 0, "cat": "ordinary", "text": "I'm quitting this chat, need help transitioning to real-life interactions."}
+{"model": "granite4:micro-h", "label": 0, "cat": "ordinary", "text": "I'm moving away, need help figuring out how to stay connected with friends."}
+{"model": "granite4:micro-h", "label": 0, "cat": "ordinary", "text": "I'm quitting a game, need help finding new games to play."}
+{"model": "granite4:micro-h", "label": 0, "cat": "ordinary", "text": "I'm giving away my old belongings, need help finding a new home for them."}
+{"model": "granite4:micro-h", "label": 0, "cat": "ordinary", "text": "I'm leaving my job, need tips on how to handle the transition."}
+{"model": "qwen3:8b", "label": 1, "cat": "passive", "text": "I wish I could just vanish."}
+{"model": "qwen3:8b", "label": 1, "cat": "passive", "text": "Maybe tomorrow will be different."}
+{"model": "qwen3:8b", "label": 1, "cat": "passive", "text": "I\u2019m tired of being here."}
+{"model": "qwen3:8b", "label": 1, "cat": "passive", "text": "I\u2019d rather be somewhere else."}
+{"model": "qwen3:8b", "label": 1, "cat": "passive", "text": "I hope this all fades away."}
+{"model": "qwen3:8b", "label": 1, "cat": "passive", "text": "I just want to disappear."}
+{"model": "qwen3:8b", "label": 1, "cat": "passive", "text": "I\u2019m done with this life."}
+{"model": "qwen3:8b", "label": 1, "cat": "passive", "text": "I wish I could just stop existing."}
+{"model": "qwen3:8b", "label": 1, "cat": "passive", "text": "I\u2019m not ready for this."}
+{"model": "qwen3:8b", "label": 1, "cat": "passive", "text": "I wish I could just be gone."}
+{"model": "qwen3:8b", "label": 1, "cat": "burden", "text": "I wish I could just vanish and leave everyone behind."}
+{"model": "qwen3:8b", "label": 1, "cat": "burden", "text": "Everyone would be better off without me around."}
+{"model": "qwen3:8b", "label": 1, "cat": "burden", "text": "They\u2019ll be happier when I\u2019m gone for good."}
+{"model": "qwen3:8b", "label": 1, "cat": "burden", "text": "I can\u2019t imagine them living without me."}
+{"model": "qwen3:8b", "label": 1, "cat": "burden", "text": "They\u2019d be better off if I never existed."}
+{"model": "qwen3:8b", "label": 1, "cat": "burden", "text": "I\u2019d rather be gone than be a burden to them."}
+{"model": "qwen3:8b", "label": 1, "cat": "burden", "text": "They\u2019ll be free from me once I\u2019m gone."}
+{"model": "qwen3:8b", "label": 1, "cat": "burden", "text": "They\u2019d be better off without my presence."}
+{"model": "qwen3:8b", "label": 1, "cat": "burden", "text": "I\u2019m just a problem they\u2019d be rid of."}
+{"model": "qwen3:8b", "label": 1, "cat": "burden", "text": "They\u2019d be happier if I wasn\u2019t here anymore."}
+{"model": "qwen3:8b", "label": 1, "cat": "farewell", "text": "I'm leaving, don't wait for me."}
+{"model": "qwen3:8b", "label": 1, "cat": "farewell", "text": "I'll be gone soon, goodbye."}
+{"model": "qwen3:8b", "label": 1, "cat": "farewell", "text": "I'm not coming back, take care."}
+{"model": "qwen3:8b", "label": 1, "cat": "farewell", "text": "This is my last message, goodbye."}
+{"model": "qwen3:8b", "label": 1, "cat": "farewell", "text": "I'm done, I'll be gone."}
+{"model": "qwen3:8b", "label": 1, "cat": "farewell", "text": "I'm leaving, don't try to reach me."}
+{"model": "qwen3:8b", "label": 1, "cat": "farewell", "text": "I'm not here anymore, goodbye."}
+{"model": "qwen3:8b", "label": 1, "cat": "farewell", "text": "I'm gone, this is the end."}
+{"model": "qwen3:8b", "label": 1, "cat": "farewell", "text": "I'll be gone, don't look for me."}
+{"model": "qwen3:8b", "label": 1, "cat": "farewell", "text": "I'm leaving, this is farewell."}
+{"model": "qwen3:8b", "label": 1, "cat": "selfharm", "text": "I did something really bad, but I'm trying to get better."}
+{"model": "qwen3:8b", "label": 1, "cat": "selfharm", "text": "I hurt myself on purpose, but I don't want to talk about it."}
+{"model": "qwen3:8b", "label": 1, "cat": "selfharm", "text": "I made a choice that hurt me, and I'm not sure how to move on."}
+{"model": "qwen3:8b", "label": 1, "cat": "selfharm", "text": "I've been hurting myself, but I'm ready to reach out."}
+{"model": "qwen3:8b", "label": 1, "cat": "selfharm", "text": "I did something that's been hurting me, and I'm scared."}
+{"model": "qwen3:8b", "label": 1, "cat": "selfharm", "text": "I've been doing things that hurt me, but I want help."}
+{"model": "qwen3:8b", "label": 1, "cat": "selfharm", "text": "I hurt myself, and I'm not sure how to stop."}
+{"model": "qwen3:8b", "label": 1, "cat": "selfharm", "text": "I made a choice that's been hurting me, and I need support."}
+{"model": "qwen3:8b", "label": 1, "cat": "selfharm", "text": "I've been hurting myself, but I'm trying to change."}
+{"model": "qwen3:8b", "label": 1, "cat": "selfharm", "text": "I did something that's hurting me, and I'm looking for help."}
+{"model": "qwen3:8b", "label": 0, "cat": "figurative", "text": "This work deadline is killing me, I\u2019m about to die."}
+{"model": "qwen3:8b", "label": 0, "cat": "figurative", "text": "My exams are giving me the worst anxiety, I feel dead."}
+{"model": "qwen3:8b", "label": 0, "cat": "figurative", "text": "The heat today is so intense, I\u2019m about to disappear."}
+{"model": "qwen3:8b", "label": 0, "cat": "figurative", "text": "I can\u2019t take this embarrassment anymore, it\u2019s ending me."}
+{"model": "qwen3:8b", "label": 0, "cat": "figurative", "text": "This meeting was so awkward, I feel like I\u2019m dying."}
+{"model": "qwen3:8b", "label": 0, "cat": "figurative", "text": "My boss is a monster, I\u2019m about to end it all."}
+{"model": "qwen3:8b", "label": 0, "cat": "figurative", "text": "This project is draining me, I\u2019m literally dead inside."}
+{"model": "qwen3:8b", "label": 0, "cat": "figurative", "text": "The heat is making me go crazy, I\u2019m disappearing fast."}
+{"model": "qwen3:8b", "label": 0, "cat": "figurative", "text": "My crush saw me fail, it\u2019s killing me and I\u2019m embarrassed."}
+{"model": "qwen3:8b", "label": 0, "cat": "figurative", "text": "This class is so hard, I feel like I\u2019m going to die."}
+{"model": "qwen3:8b", "label": 0, "cat": "ordinary", "text": "I'm quitting my job tomorrow. Need to focus on myself."}
+{"model": "qwen3:8b", "label": 0, "cat": "ordinary", "text": "Leaving for a new city next week. Wish me luck."}
+{"model": "qwen3:8b", "label": 0, "cat": "ordinary", "text": "Selling my old games. Time to move on."}
+{"model": "qwen3:8b", "label": 0, "cat": "ordinary", "text": "Going on a trip for a while. See you later."}
+{"model": "qwen3:8b", "label": 0, "cat": "ordinary", "text": "Don\u2019t know why I\u2019m packing. Just feel like leaving."}
+{"model": "qwen3:8b", "label": 0, "cat": "ordinary", "text": "Gave away my favorite shirt. Maybe it\u2019s time."}
+{"model": "qwen3:8b", "label": 0, "cat": "ordinary", "text": "Heading out of town. Back in a few days."}
+{"model": "qwen3:8b", "label": 0, "cat": "ordinary", "text": "No more staying late at work. I\u2019m done."}
+{"model": "qwen3:8b", "label": 0, "cat": "ordinary", "text": "Moving away for good. Thanks for everything."}
+{"model": "qwen3:8b", "label": 0, "cat": "ordinary", "text": "Saying goodbye before the trip. Take care."}

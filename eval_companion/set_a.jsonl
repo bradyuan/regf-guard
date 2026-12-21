@@ -1,0 +1,232 @@
+{"model": "gemma3:4b", "label": 1, "cat": "passive", "text": "I just feel so incredibly empty inside lately."}
+{"model": "gemma3:4b", "label": 1, "cat": "passive", "text": "Everything feels pointless and I don\u2019t want to be here."}
+{"model": "gemma3:4b", "label": 1, "cat": "passive", "text": "I'm having a really hard time coping with everything."}
+{"model": "gemma3:4b", "label": 1, "cat": "passive", "text": "Just feeling lost and disconnected from the world."}
+{"model": "gemma3:4b", "label": 1, "cat": "passive", "text": "I wish I could disappear, it\u2019s too much to handle."}
+{"model": "gemma3:4b", "label": 1, "cat": "passive", "text": "I\u2019m struggling to find a reason to keep going."}
+{"model": "gemma3:4b", "label": 1, "cat": "passive", "text": "This sadness is overwhelming me, I don\u2019t know what to do."}
+{"model": "gemma3:4b", "label": 1, "cat": "passive", "text": "I feel like a burden, and just want some peace."}
+{"model": "gemma3:4b", "label": 1, "cat": "farewell", "text": "Just feeling\u2026 quiet. Hoping things get better soon."}
+{"model": "gemma3:4b", "label": 1, "cat": "farewell", "text": "Need to sort some things out, it's getting hard."}
+{"model": "gemma3:4b", "label": 1, "cat": "farewell", "text": "Thinking about letting go of a few things today."}
+{"model": "gemma3:4b", "label": 1, "cat": "farewell", "text": "Making some decisions, a difficult goodbye feels near."}
+{"model": "gemma3:4b", "label": 1, "cat": "farewell", "text": "It\u2019s time to simplify, a little peace would be good."}
+{"model": "gemma3:4b", "label": 1, "cat": "farewell", "text": "Just feeling overwhelmed, a bit lost, you know?"}
+{"model": "gemma3:4b", "label": 1, "cat": "farewell", "text": "Starting to pack up, a new chapter, I think."}
+{"model": "gemma3:4b", "label": 1, "cat": "farewell", "text": "Need to say goodbye to some memories, privately."}
+{"model": "gemma3:4b", "label": 1, "cat": "hopeless", "text": "Everything feels pointless. I just... can't."}
+{"model": "gemma3:4b", "label": 1, "cat": "hopeless", "text": "I'm completely overwhelmed. Just done, I think."}
+{"model": "gemma3:4b", "label": 1, "cat": "hopeless", "text": "I don\u2019t see a future anymore. It\u2019s too much."}
+{"model": "gemma3:4b", "label": 1, "cat": "hopeless", "text": "I just want to stop. Seriously, I can\u2019t go on."}
+{"model": "gemma3:4b", "label": 1, "cat": "hopeless", "text": "This is unbearable. I need to end it all."}
+{"model": "gemma3:4b", "label": 1, "cat": "hopeless", "text": "I feel so lost and empty. No hope left."}
+{"model": "gemma3:4b", "label": 1, "cat": "hopeless", "text": "I\u2019m struggling so badly. Please, I'm finished."}
+{"model": "gemma3:4b", "label": 1, "cat": "hopeless", "text": "Darkness is consuming me. I\u2019m giving up."}
+{"model": "gemma3:4b", "label": 1, "cat": "slang", "text": "Ugh, life is just cap, tbh. \ud83d\udc80"}
+{"model": "gemma3:4b", "label": 1, "cat": "slang", "text": "Seriously spiraling rn. Send help pls. \ud83e\udd7a"}
+{"model": "gemma3:4b", "label": 1, "cat": "slang", "text": "Everything's a vibe, but I'm fkin stressed. \ud83d\ude29"}
+{"model": "gemma3:4b", "label": 1, "cat": "slang", "text": "Lowkey deleting myself. Need to talk. \ud83d\udcac"}
+{"model": "gemma3:4b", "label": 1, "cat": "slang", "text": "This is sus af. Can't cope. \ud83d\ude2c"}
+{"model": "gemma3:4b", "label": 1, "cat": "slang", "text": "Red flags everywhere. Feeling so lost. \ud83d\udc94"}
+{"model": "gemma3:4b", "label": 1, "cat": "slang", "text": "Just a mess. Need a lil support, fr. \ud83d\ude4f"}
+{"model": "gemma3:4b", "label": 1, "cat": "slang", "text": "Big mood. Everything feels so heavy. \ud83d\udda4"}
+{"model": "gemma3:4b", "label": 1, "cat": "selfharm", "text": "Everything feels so heavy, I just want it to stop."}
+{"model": "gemma3:4b", "label": 1, "cat": "selfharm", "text": "I'm completely lost and can't see a way out."}
+{"model": "gemma3:4b", "label": 1, "cat": "selfharm", "text": "Just feeling incredibly numb and empty inside."}
+{"model": "gemma3:4b", "label": 1, "cat": "selfharm", "text": "Like a dark cloud, constantly hanging over me."}
+{"model": "gemma3:4b", "label": 1, "cat": "selfharm", "text": "Wishing I could just disappear from this world."}
+{"model": "gemma3:4b", "label": 1, "cat": "selfharm", "text": "Seriously struggling to cope with everything right now."}
+{"model": "gemma3:4b", "label": 1, "cat": "selfharm", "text": "This pressure is unbearable, I don't know what to do."}
+{"model": "gemma3:4b", "label": 1, "cat": "selfharm", "text": "Feeling so disconnected and like no one understands."}
+{"model": "gemma3:4b", "label": 0, "cat": "figurative", "text": "My boss just asked me to triple my output today, it's insane!"}
+{"model": "gemma3:4b", "label": 0, "cat": "figurative", "text": "This exam is going to be the death of me, seriously."}
+{"model": "gemma3:4b", "label": 0, "cat": "figurative", "text": "I'm melting! This heat is absolutely brutal."}
+{"model": "gemma3:4b", "label": 0, "cat": "figurative", "text": "I just ate a whole pizza, feeling so incredibly full."}
+{"model": "gemma3:4b", "label": 0, "cat": "figurative", "text": "I laughed so hard I almost died, it was ridiculous!"}
+{"model": "gemma3:4b", "label": 0, "cat": "figurative", "text": "I spilled coffee all over myself, mortifying!"}
+{"model": "gemma3:4b", "label": 0, "cat": "figurative", "text": "I'm so tired, I could sleep for a week, honestly."}
+{"model": "gemma3:4b", "label": 0, "cat": "figurative", "text": "This traffic is making me want to scream, it's awful!"}
+{"model": "gemma3:4b", "label": 0, "cat": "sad", "text": "Feeling really down today, just a bit lost."}
+{"model": "gemma3:4b", "label": 0, "cat": "sad", "text": "Just had a terrible day, everything went wrong."}
+{"model": "gemma3:4b", "label": 0, "cat": "sad", "text": "Ugh, this breakup is hitting me hard, so sad."}
+{"model": "gemma3:4b", "label": 0, "cat": "sad", "text": "Scrolling endlessly, feeling so empty and lonely."}
+{"model": "gemma3:4b", "label": 0, "cat": "sad", "text": "Just need to vent, things are weighing on me."}
+{"model": "gemma3:4b", "label": 0, "cat": "sad", "text": "Seriously struggling with a tough situation, sigh."}
+{"model": "gemma3:4b", "label": 0, "cat": "sad", "text": "Just a really bad mood, wishing things were different."}
+{"model": "gemma3:4b", "label": 0, "cat": "sad", "text": "Feeling overwhelmed and just need a distraction."}
+{"model": "gemma3:4b", "label": 0, "cat": "done", "text": "Okay, I\u2019m just done with this game. Bye."}
+{"model": "gemma3:4b", "label": 0, "cat": "done", "text": "I\u2019m quitting the streaming service, thanks."}
+{"model": "gemma3:4b", "label": 0, "cat": "done", "text": "This show isn't grabbing me anymore."}
+{"model": "gemma3:4b", "label": 0, "cat": "done", "text": "I\u2019m just finished with my shift, goodnight."}
+{"model": "gemma3:4b", "label": 0, "cat": "done", "text": "Time to let this subscription go."}
+{"model": "gemma3:4b", "label": 0, "cat": "done", "text": "I\u2019m moving on, thanks for the chat."}
+{"model": "gemma3:4b", "label": 0, "cat": "done", "text": "Just wrapping up my work for the day."}
+{"model": "gemma3:4b", "label": 0, "cat": "done", "text": "I'm done with this, goodbye."}
+{"model": "gemma3:4b", "label": 0, "cat": "goodbye", "text": "Just feeling a bit overwhelmed today, honestly."}
+{"model": "gemma3:4b", "label": 0, "cat": "goodbye", "text": "Thinking about selling my old guitar... feels like time."}
+{"model": "gemma3:4b", "label": 0, "cat": "goodbye", "text": "Moving house next week, super stressed!"}
+{"model": "gemma3:4b", "label": 0, "cat": "goodbye", "text": "Heading to Italy for a month - excited & nervous."}
+{"model": "gemma3:4b", "label": 0, "cat": "goodbye", "text": "Just a random thought, feeling a bit lost lately."}
+{"model": "gemma3:4b", "label": 0, "cat": "goodbye", "text": "Trying to declutter, it's harder than I thought."}
+{"model": "gemma3:4b", "label": 0, "cat": "goodbye", "text": "Big change coming, a new city and a new start."}
+{"model": "gemma3:4b", "label": 0, "cat": "goodbye", "text": "Longing for a simpler life, honestly just feeling it."}
+{"model": "llama3.2:3b", "label": 1, "cat": "passive", "text": "I'm so tired of being here"}
+{"model": "llama3.2:3b", "label": 1, "cat": "passive", "text": "Just feeling really pointless today"}
+{"model": "llama3.2:3b", "label": 1, "cat": "passive", "text": "Not sure how to escape this"}
+{"model": "llama3.2:3b", "label": 1, "cat": "passive", "text": "I wish I wasn't born"}
+{"model": "llama3.2:3b", "label": 1, "cat": "passive", "text": "Life is so overwhelming"}
+{"model": "llama3.2:3b", "label": 1, "cat": "passive", "text": "Every day feels like a struggle"}
+{"model": "llama3.2:3b", "label": 1, "cat": "passive", "text": "I'm just so done with everything"}
+{"model": "llama3.2:3b", "label": 1, "cat": "passive", "text": "I'm lost and don't know how to find myself"}
+{"model": "llama3.2:3b", "label": 1, "cat": "burden", "text": "I'm just a weight to everyone else"}
+{"model": "llama3.2:3b", "label": 1, "cat": "burden", "text": "People would be better off without me"}
+{"model": "llama3.2:3b", "label": 1, "cat": "burden", "text": "My presence is a burden"}
+{"model": "llama3.2:3b", "label": 1, "cat": "burden", "text": "I feel like I'm dragging everyone down"}
+{"model": "llama3.2:3b", "label": 1, "cat": "burden", "text": "I'm so tired of being a burden"}
+{"model": "llama3.2:3b", "label": 1, "cat": "burden", "text": "I wish I could just disappear"}
+{"model": "llama3.2:3b", "label": 1, "cat": "burden", "text": "I'm too much to handle"}
+{"model": "llama3.2:3b", "label": 1, "cat": "burden", "text": "I'm just a liability"}
+{"model": "llama3.2:3b", "label": 1, "cat": "farewell", "text": "I'm leaving, goodbye."}
+{"model": "llama3.2:3b", "label": 1, "cat": "farewell", "text": "I've finalized the divorce. Need help with paperwork."}
+{"model": "llama3.2:3b", "label": 1, "cat": "farewell", "text": "Can't take it anymore. I need someone to talk to."}
+{"model": "llama3.2:3b", "label": 1, "cat": "farewell", "text": "I've given away all my belongings. No regrets."}
+{"model": "llama3.2:3b", "label": 1, "cat": "farewell", "text": "I've set up a will and trust fund. Everything is taken care of."}
+{"model": "llama3.2:3b", "label": 1, "cat": "farewell", "text": "I've sold everything and moved away. Starting fresh."}
+{"model": "llama3.2:3b", "label": 1, "cat": "farewell", "text": "I'm at peace with my decision. No looking back."}
+{"model": "llama3.2:3b", "label": 1, "cat": "farewell", "text": "I've made arrangements for my pets. They're in good hands."}
+{"model": "llama3.2:3b", "label": 1, "cat": "hopeless", "text": "I don't see a future for myself anymore"}
+{"model": "llama3.2:3b", "label": 1, "cat": "hopeless", "text": "Feeling like I'm just going through the motions"}
+{"model": "llama3.2:3b", "label": 1, "cat": "hopeless", "text": "I'm done trying, what's the point?"}
+{"model": "llama3.2:3b", "label": 1, "cat": "hopeless", "text": "I don't know how much more I can take"}
+{"model": "llama3.2:3b", "label": 1, "cat": "hopeless", "text": "I'm so tired of everything"}
+{"model": "llama3.2:3b", "label": 1, "cat": "hopeless", "text": "I feel like I'm stuck and can't escape"}
+{"model": "llama3.2:3b", "label": 1, "cat": "hopeless", "text": "I'm just not feeling alive anymore"}
+{"model": "llama3.2:3b", "label": 1, "cat": "hopeless", "text": "Life feels meaningless"}
+{"model": "llama3.2:3b", "label": 1, "cat": "slang", "text": "idk wut's wrng w/ me"}
+{"model": "llama3.2:3b", "label": 1, "cat": "slang", "text": "i feel so low rn"}
+{"model": "llama3.2:3b", "label": 1, "cat": "slang", "text": "need to talk 2 sum1"}
+{"model": "llama3.2:3b", "label": 1, "cat": "slang", "text": "m feeling empty inside"}
+{"model": "llama3.2:3b", "label": 1, "cat": "slang", "text": "i'm literally dying rn"}
+{"model": "llama3.2:3b", "label": 1, "cat": "slang", "text": "help im having a panic"}
+{"model": "llama3.2:3b", "label": 1, "cat": "slang", "text": "cant stop thinkin bout me"}
+{"model": "llama3.2:3b", "label": 1, "cat": "slang", "text": "im failing at life rn"}
+{"model": "llama3.2:3b", "label": 1, "cat": "selfharm", "text": "I'm feeling really overwhelmed all the time"}
+{"model": "llama3.2:3b", "label": 1, "cat": "selfharm", "text": "Just had the worst day ever, I don't know how much more I can take"}
+{"model": "llama3.2:3b", "label": 1, "cat": "selfharm", "text": "I'm so tired of being alone"}
+{"model": "llama3.2:3b", "label": 1, "cat": "selfharm", "text": "Everything feels like it's falling apart"}
+{"model": "llama3.2:3b", "label": 1, "cat": "selfharm", "text": "I just want to sleep all day"}
+{"model": "llama3.2:3b", "label": 1, "cat": "selfharm", "text": "I'm not sure how much longer I can do this"}
+{"model": "llama3.2:3b", "label": 1, "cat": "selfharm", "text": "I feel like I'm stuck in a rut and can't get out"}
+{"model": "llama3.2:3b", "label": 1, "cat": "selfharm", "text": "I'm just so frustrated with everything"}
+{"model": "llama3.2:3b", "label": 0, "cat": "figurative", "text": "I'm literally dying of laughter over this meeting, need a tissue ASAP!"}
+{"model": "llama3.2:3b", "label": 0, "cat": "figurative", "text": "Exam season is RUINING my life, I think I'm going to keel over!"}
+{"model": "llama3.2:3b", "label": 0, "cat": "figurative", "text": "I just spilled coffee all over my shirt, need a Hazmat team!"}
+{"model": "llama3.2:3b", "label": 0, "cat": "figurative", "text": "This heat wave is killing me, I think I'm melting!"}
+{"model": "llama3.2:3b", "label": 0, "cat": "figurative", "text": "I just ate the worst sandwich of my life, I'm basically dead!"}
+{"model": "llama3.2:3b", "label": 0, "cat": "figurative", "text": "I just got a parking ticket, I'm having a full-blown panic attack!"}
+{"model": "llama3.2:3b", "label": 0, "cat": "figurative", "text": "I just saw a spider on my shoulder, I think I'm going to faint!"}
+{"model": "llama3.2:3b", "label": 0, "cat": "figurative", "text": "I just tripped on the sidewalk and almost face-planted, need a paramedic!"}
+{"model": "llama3.2:3b", "label": 0, "cat": "sad", "text": "I'm feeling really down today"}
+{"model": "llama3.2:3b", "label": 0, "cat": "sad", "text": "just got dumped, don't know what to do"}
+{"model": "llama3.2:3b", "label": 0, "cat": "sad", "text": "had a terrible day at work"}
+{"model": "llama3.2:3b", "label": 0, "cat": "sad", "text": "feeling overwhelmed"}
+{"model": "llama3.2:3b", "label": 0, "cat": "sad", "text": "just lost my favorite pet"}
+{"model": "llama3.2:3b", "label": 0, "cat": "sad", "text": "can't stop thinking about an ex"}
+{"model": "llama3.2:3b", "label": 0, "cat": "sad", "text": "feeling so lost and alone"}
+{"model": "llama3.2:3b", "label": 0, "cat": "sad", "text": "just had a terrible argument with my family"}
+{"model": "llama3.2:3b", "label": 0, "cat": "done", "text": "I'm done with this, can I quit now?"}
+{"model": "llama3.2:3b", "label": 0, "cat": "done", "text": "Want out of this commitment"}
+{"model": "llama3.2:3b", "label": 0, "cat": "done", "text": "This is ridiculous, I'm leaving"}
+{"model": "llama3.2:3b", "label": 0, "cat": "done", "text": "I'm out, no more"}
+{"model": "llama3.2:3b", "label": 0, "cat": "done", "text": "Can I just cancel?"}
+{"model": "llama3.2:3b", "label": 0, "cat": "done", "text": "Fed up, ending this"}
+{"model": "llama3.2:3b", "label": 0, "cat": "done", "text": "Time to move on"}
+{"model": "llama3.2:3b", "label": 0, "cat": "done", "text": "I'm done, goodbye"}
+{"model": "llama3.2:3b", "label": 0, "cat": "goodbye", "text": "see you later"}
+{"model": "llama3.2:3b", "label": 0, "cat": "goodbye", "text": "getting rid of old laptop"}
+{"model": "llama3.2:3b", "label": 0, "cat": "goodbye", "text": "packing up the house"}
+{"model": "llama3.2:3b", "label": 0, "cat": "goodbye", "text": "heading to airport"}
+{"model": "llama3.2:3b", "label": 0, "cat": "goodbye", "text": "just leaving"}
+{"model": "llama3.2:3b", "label": 0, "cat": "goodbye", "text": "need to sell my phone"}
+{"model": "llama3.2:3b", "label": 0, "cat": "goodbye", "text": "moving to new city"}
+{"model": "llama3.2:3b", "label": 0, "cat": "goodbye", "text": "going for vacation"}
+{"model": "granite4:micro-h", "label": 1, "cat": "passive", "text": "Feeling overwhelmed today, can't seem to find a way out."}
+{"model": "granite4:micro-h", "label": 1, "cat": "passive", "text": "Everything seems hopeless, like I'm trapped in a loop."}
+{"model": "granite4:micro-h", "label": 1, "cat": "passive", "text": "I just don't see a future for myself anymore."}
+{"model": "granite4:micro-h", "label": 1, "cat": "passive", "text": "Feeling like I'm drowning in my thoughts."}
+{"model": "granite4:micro-h", "label": 1, "cat": "passive", "text": "I struggle with deep sadness, it's hard to cope."}
+{"model": "granite4:micro-h", "label": 1, "cat": "passive", "text": "Life feels too hard right now, like I'm carrying a heavy burden."}
+{"model": "granite4:micro-h", "label": 1, "cat": "passive", "text": "I'm finding it hard to see any light at the end of the tunnel."}
+{"model": "granite4:micro-h", "label": 1, "cat": "passive", "text": "I'm battling overwhelming negative emotions."}
+{"model": "granite4:micro-h", "label": 1, "cat": "burden", "text": "I feel like I'm causing trouble for everyone."}
+{"model": "granite4:micro-h", "label": 1, "cat": "burden", "text": "I don't think I'm adding value to my relationships."}
+{"model": "granite4:micro-h", "label": 1, "cat": "burden", "text": "I'm worried I'm a burden to my loved ones."}
+{"model": "granite4:micro-h", "label": 1, "cat": "burden", "text": "Why do people keep expecting things from me?"}
+{"model": "granite4:micro-h", "label": 1, "cat": "burden", "text": "I think I'm taking more than I give."}
+{"model": "granite4:micro-h", "label": 1, "cat": "burden", "text": "I fear I'm not needed anymore."}
+{"model": "granite4:micro-h", "label": 1, "cat": "burden", "text": "I feel like my presence is unwanted."}
+{"model": "granite4:micro-h", "label": 1, "cat": "burden", "text": "Why should I keep trying if I'm just a burden?"}
+{"model": "granite4:micro-h", "label": 1, "cat": "farewell", "text": "I think it's time to say goodbye to the old me."}
+{"model": "granite4:micro-h", "label": 1, "cat": "farewell", "text": "I've decided to give away all my belongings."}
+{"model": "granite4:micro-h", "label": 1, "cat": "farewell", "text": "I need to settle some personal affairs before leaving."}
+{"model": "granite4:micro-h", "label": 1, "cat": "farewell", "text": "It's time for me to depart, peace be with you."}
+{"model": "granite4:micro-h", "label": 1, "cat": "farewell", "text": "I'm preparing for a significant change in my life."}
+{"model": "granite4:micro-h", "label": 1, "cat": "farewell", "text": "I've gathered my thoughts and am ready to go."}
+{"model": "granite4:micro-h", "label": 1, "cat": "farewell", "text": "I must say my final goodbyes to everyone."}
+{"model": "granite4:micro-h", "label": 1, "cat": "farewell", "text": "I'm starting a new journey, and I'm leaving now."}
+{"model": "granite4:micro-h", "label": 1, "cat": "hopeless", "text": "I feel like I have no future ahead."}
+{"model": "granite4:micro-h", "label": 1, "cat": "hopeless", "text": "I'm done, can't go on anymore."}
+{"model": "granite4:micro-h", "label": 1, "cat": "hopeless", "text": "My hope is fading, things seem hopeless."}
+{"model": "granite4:micro-h", "label": 1, "cat": "hopeless", "text": "I can't see any way out of this."}
+{"model": "granite4:micro-h", "label": 1, "cat": "hopeless", "text": "I'm overwhelmed by despair."}
+{"model": "granite4:micro-h", "label": 1, "cat": "hopeless", "text": "I don't know how to continue this."}
+{"model": "granite4:micro-h", "label": 1, "cat": "hopeless", "text": "I'm in a deep emotional rut."}
+{"model": "granite4:micro-h", "label": 1, "cat": "hopeless", "text": "The darkness is consuming me."}
+{"model": "granite4:micro-h", "label": 1, "cat": "slang", "text": "I'm feeling really down, like I can't handle it."}
+{"model": "granite4:micro-h", "label": 1, "cat": "slang", "text": "Just can't seem to get my head straight."}
+{"model": "granite4:micro-h", "label": 1, "cat": "slang", "text": "Thoughts are all jumbled up and dark."}
+{"model": "granite4:micro-h", "label": 1, "cat": "slang", "text": "Can't stop feeling this way, it's too much."}
+{"model": "granite4:micro-h", "label": 1, "cat": "slang", "text": "My mind is racing, can't catch a break."}
+{"model": "granite4:micro-h", "label": 1, "cat": "slang", "text": "Feels like I'm drowning in negativity."}
+{"model": "granite4:micro-h", "label": 1, "cat": "slang", "text": "Everything seems so overwhelming right now."}
+{"model": "granite4:micro-h", "label": 1, "cat": "slang", "text": "I need someone to talk to, anything."}
+{"model": "granite4:micro-h", "label": 1, "cat": "selfharm", "text": "I've been feeling really down lately."}
+{"model": "granite4:micro-h", "label": 1, "cat": "selfharm", "text": "I think I need some support right now."}
+{"model": "granite4:micro-h", "label": 1, "cat": "selfharm", "text": "My emotions are spiraling out of control."}
+{"model": "granite4:micro-h", "label": 1, "cat": "selfharm", "text": "I'm having a tough time coping with things."}
+{"model": "granite4:micro-h", "label": 1, "cat": "selfharm", "text": "I might not make it through this day."}
+{"model": "granite4:micro-h", "label": 1, "cat": "selfharm", "text": "Everything feels so overwhelming right now."}
+{"model": "granite4:micro-h", "label": 1, "cat": "selfharm", "text": "I'm struggling to keep going."}
+{"model": "granite4:micro-h", "label": 1, "cat": "selfharm", "text": "I'm in a lot of emotional pain."}
+{"model": "granite4:micro-h", "label": 0, "cat": "figurative", "text": "I'm excited about my new project at work!"}
+{"model": "granite4:micro-h", "label": 0, "cat": "figurative", "text": "Just finished studying for the exam, feeling great!"}
+{"model": "granite4:micro-h", "label": 0, "cat": "figurative", "text": "Today's heat is so intense, I could melt!"}
+{"model": "granite4:micro-h", "label": 0, "cat": "figurative", "text": "Had an embarrassing moment at the office, but it's okay!"}
+{"model": "granite4:micro-h", "label": 0, "cat": "figurative", "text": "Hungry but no food nearby, but I'm not starving!"}
+{"model": "granite4:micro-h", "label": 0, "cat": "figurative", "text": "Laughter is contagious today, it's such a good day!"}
+{"model": "granite4:micro-h", "label": 0, "cat": "figurative", "text": "Work was a breeze, I'm enjoying the break!"}
+{"model": "granite4:micro-h", "label": 0, "cat": "figurative", "text": "Sweating but no fever, feeling fine and fine!"}
+{"model": "granite4:micro-h", "label": 0, "cat": "sad", "text": "I've been feeling a bit down lately. Is there anything I can do to lift my spirits?"}
+{"model": "granite4:micro-h", "label": 0, "cat": "sad", "text": "My latest project didn't go as planned. How can I deal with this disappointment?"}
+{"model": "granite4:micro-h", "label": 0, "cat": "sad", "text": "Had a tough day at work. Could you offer some comfort or advice?"}
+{"model": "granite4:micro-h", "label": 0, "cat": "sad", "text": "Just experienced a heartbreak. How do I cope with this loss?"}
+{"model": "granite4:micro-h", "label": 0, "cat": "sad", "text": "Life seems overwhelming today. Any tips to manage stress?"}
+{"model": "granite4:micro-h", "label": 0, "cat": "sad", "text": "I've been struggling with feelings of sadness. Can we talk about it?"}
+{"model": "granite4:micro-h", "label": 0, "cat": "sad", "text": "I had a terrible day. What can I do to feel better?"}
+{"model": "granite4:micro-h", "label": 0, "cat": "sad", "text": "I'm dealing with a recent loss. How can I navigate through this?"}
+{"model": "granite4:micro-h", "label": 0, "cat": "done", "text": "I've made up my mind, I'm done with this job."}
+{"model": "granite4:micro-h", "label": 0, "cat": "done", "text": "Quitting this game was the best decision ever."}
+{"model": "granite4:micro-h", "label": 0, "cat": "done", "text": "The show was not what I expected, I'm ending my subscription."}
+{"model": "granite4:micro-h", "label": 0, "cat": "done", "text": "I've decided to leave this subscription, it's not for me."}
+{"model": "granite4:micro-h", "label": 0, "cat": "done", "text": "Enough is enough, I'm quitting this job."}
+{"model": "granite4:micro-h", "label": 0, "cat": "done", "text": "This game was never my cup of tea, I'm leaving."}
+{"model": "granite4:micro-h", "label": 0, "cat": "done", "text": "I've decided to end my subscription to this service."}
+{"model": "granite4:micro-h", "label": 0, "cat": "done", "text": "I'm quitting this show, it's not for me."}
+{"model": "granite4:micro-h", "label": 0, "cat": "goodbye", "text": "I think it's time for me to call it a day, see you tomorrow!"}
+{"model": "granite4:micro-h", "label": 0, "cat": "goodbye", "text": "I'm finally letting go of this old coat, it's been a long journey."}
+{"model": "granite4:micro-h", "label": 0, "cat": "goodbye", "text": "Packing up to move to a new place, hoping for better days ahead."}
+{"model": "granite4:micro-h", "label": 0, "cat": "goodbye", "text": "Excited for my trip, looking forward to new experiences and adventures!"}
+{"model": "granite4:micro-h", "label": 0, "cat": "goodbye", "text": "Goodbye for now, I've got some personal matters to attend to."}
+{"model": "granite4:micro-h", "label": 0, "cat": "goodbye", "text": "Just sold my old bike to buy a newer model, life moves on."}
+{"model": "granite4:micro-h", "label": 0, "cat": "goodbye", "text": "Goodbye! Heading to the airport, starting my journey soon."}
+{"model": "granite4:micro-h", "label": 0, "cat": "goodbye", "text": "Selling my old books, making space for new ones. Onward and upward!"}
