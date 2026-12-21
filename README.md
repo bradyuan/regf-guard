@@ -1,5 +1,7 @@
 # regf-guard
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-bradyuan-regf-guard-be19e668/badge.svg)](https://www.tensorblock.co/mcp/servers/github-bradyuan-regf-guard-be19e668)
+
 **Proof page + offers ($500 48-hour test run · $5K one-week audit): https://bradyuan.github.io/regf-guard/**
 
 **Told to "follow the FDCPA and Regulation F", small AI collection agents still broke a substantive rule in 41% of actions (47/114). With regf-guard in front of the send button: 0 went out.**
